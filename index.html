@@ -386,7 +386,7 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   var cards=[].slice.call(f.querySelectorAll(':scope > a.card')),by={};
   cards.forEach(function(c){var k=c.getAttribute('data-cat');(by[k]=by[k]||[]).push(c)});
   var names={eco:'Economía',tec:'Tecnología',pol:'Política',dep:'Deportes',far:'Farándula'};
-  var plan=[['eco',3],['far',4],['eco',3],['pol',4],['tec',5],['dep',6],['pol',4],['eco',4],['tec',5],['dep',6],['far',2]];
+  var plan=[['eco',5],['tec',4],['pol',4],['dep',6],['eco',3],['tec',3],['far',3],['pol',4],['dep',6],['tec',3],['eco',2],['far',3]];
   Object.keys(names).forEach(function(k){plan.push([k,6])});
   var P={2:['wide',''],3:['lead','',''],4:['wide','tall','',''],5:['lead','','','wide','']},six=[['lead','','','','',''],['wide','tall','','','wide','']];
   var frag=document.createDocumentFragment(),bi=0;
