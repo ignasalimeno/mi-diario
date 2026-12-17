@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi Diario · Portada del jueves 17 de diciembre de 2026</title>
+<meta name="description" content="Portada personal de noticias: política, economía, farándula y tecnología, con indicadores clave de mercados y dólar.">
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--ink:#14171c;--mut:#5d6673;--line:#e1e4e9;--pol:#1d4ed8;--eco:#0f766e;--far:#c2410c;--tec:#6d28d9}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#181b21;--ink:#eef0f3;--mut:#9aa3b0;--line:#2a2f38;--pol:#7aa2ff;--eco:#4fd1c1;--far:#ff9a63;--tec:#b79bff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:18px 0 12px;flex-wrap:wrap}
+.brand h1{margin:0;font:800 30px/1 Georgia,"Times New Roman",serif;letter-spacing:-.5px}
+.brand h1 span{color:var(--pol)}
+.brand .date{color:var(--mut);font-size:14px}
+.nav{display:flex;gap:6px;padding:8px 0 12px;overflow-x:auto;border-top:1px solid var(--line)}
+.nav a{padding:6px 12px;border-radius:99px;border:1px solid var(--line);font-size:13px;font-weight:600;white-space:nowrap}
+.nav a:hover{background:var(--bg)}
+main{max-width:1120px;margin:0 auto;padding:20px 16px 48px}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;margin-bottom:28px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.img{aspect-ratio:16/9;display:flex;align-items:flex-end;padding:12px;color:#fff;position:relative;overflow:hidden}
+.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.img em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,0,0,.45);padding:3px 8px;border-radius:99px;position:relative;z-index:1}
+.pol .img{background:linear-gradient(135deg,#1e3a8a,#3b82f6)}
+.eco .img{background:linear-gradient(135deg,#115e59,#2dd4bf)}
+.far .img{background:linear-gradient(135deg,#9a3412,#fb923c)}
+.tec .img{background:linear-gradient(135deg,#4c1d95,#a78bfa)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h3{margin:0;font:700 18px/1.25 Georgia,"Times New Roman",serif}
+.body p{margin:0;color:var(--mut);font-size:14px}
+.src{margin-top:auto;padding-top:6px;font-size:12px;color:var(--mut)}
+.big h3{font-size:28px}.big .img{aspect-ratio:16/8}
+.side{display:flex;flex-direction:column;gap:16px}
+.side .card .img{aspect-ratio:16/6}
+section{margin-bottom:32px}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding-bottom:8px;border-bottom:3px solid var(--c)}
+.sh h2{margin:0;font:800 20px/1 system-ui,sans-serif;color:var(--c)}
+.pol{--c:var(--pol)}.eco{--c:var(--eco)}.far{--c:var(--far)}.tec{--c:var(--tec)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.note{font-size:13px;color:var(--mut);background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin-bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.note button{font:600 12px system-ui,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer}
+.mk{margin-bottom:26px}.asof{font-size:12px;font-weight:500;color:var(--mut);margin-left:auto}
+.idx{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.ix{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.ix .n{font-size:12px;color:var(--mut);font-weight:600}.ix b{font-size:20px;font-variant-numeric:tabular-nums}
+.ix .mu{font-size:13px;color:var(--mut)}
+.up{color:#16a34a;font-weight:700;font-size:13px}.dn{color:#dc2626;font-weight:700;font-size:13px}
+.badge{position:absolute;top:10px;right:10px;font-size:11px;font-weight:800;letter-spacing:.06em;padding:3px 8px;border-radius:99px;background:#16a34a;color:#fff;z-index:2}
+.card.read{opacity:.55}
+.card.read .badge{background:#6b7280}
+.card.read h3{font-weight:600}
+footer{max-width:1120px;margin:0 auto;padding:0 16px 40px;font-size:12px;color:var(--mut)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><h1>Mi <span>Diario</span></h1><div class="date">Jueves 17 de diciembre de 2026 · edición de la tarde</div></div>
+  <nav class="nav" id="nav-n"><a href="#politica">Política</a><a href="#economia">Economía</a><a href="#farandula">Farándula</a><a href="#tecnologia">Tecnología</a></nav>
+</div></header>
+
+<main>
+<div class="note"><span id="stamp">Edición: jueves 17/12/2026 · 14:00 hs · <b id="cnt"></b></span><span class="acts"><button id="markall" type="button">Marcar todo como leído</button></span></div>
+
+<section id="mercados" class="mk">
+  <div class="sh" style="--c:var(--ink)"><h2>Indicadores clave</h2><span class="asof" id="mk-asof">S&amp;P 500 y Nasdaq: cierre del 16/12 · Bitcoin: 17/12 13:35 · Oro: 15/12 · Dólar y riesgo país: 16/12</span></div>
+  <div class="idx">
+    <div class="ix"><span class="n">S&amp;P 500</span><b>6.974,08</b><span class="up" data-chg="1.17">+1,17%</span></div>
+    <div class="ix"><span class="n">Nasdaq Composite</span><b>23.448,50</b><span class="up" data-chg="1.48">+1,48%</span></div>
+    <div class="ix"><span class="n">Bitcoin</span><b>US$ 45.500</b><span class="up" data-chg="6.93">+6,93%</span></div>
+    <div class="ix"><span class="n">Oro (onza)</span><b>≈ US$ 3.700</b><span class="mu">15/12</span></div>
+    <div class="ix"><span class="n">Dólar blue</span><b>$1.705</b><span class="mu">venta · 16/12</span></div>
+    <div class="ix"><span class="n">Dólar oficial (BNA)</span><b>$1.645</b><span class="mu">venta · 16/12</span></div>
+    <div class="ix"><span class="n">Riesgo país</span><b>877 pb</b><span class="mu">−7,5% · 16/12</span></div>
+  </div>
+</section>
+
+<div class="hero">
+  <a class="card pol big" href="https://www.infobae.com/politica/2026/12/17/el-gobierno-obtuvo-su-reforma-electoral-y-cree-que-el-nuevo-escenario-favorecera-a-la-reeleccion-de-milei/" target="_blank" rel="noopener">
+    <div class="img"><img src="https://www.infobae.com/resizer/v2/RENRGY7FI5BXRLWLF3VVPD77CI.jpeg?auth=5e050450ca1dada6bd8b968077e81df6656d709b1ce8da12a1a04ac0fc6203ce&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><em>Política</em></div>
+    <div class="body"><h3>El Gobierno obtuvo su reforma electoral y cree que el nuevo escenario favorecerá a la reelección de Milei</h3><p>Diputados aprobó la reforma y el oficialismo la celebra: la suspensión de las primarias ordena el tablero rumbo a 2027.</p><div class="src">Infobae · Política</div></div>
+  </a>
+  <div class="side">
+    <a class="card eco" href="https://www.infobae.com/economia/2026/12/16/los-bonos-argentinos-rebotaron-hasta-4-y-el-riesgo-pais-cayo-debajo-de-los-900-puntos-basicos/" target="_blank" rel="noopener">
+      <div class="img"><em>Economía</em></div>
+      <div class="body"><h3>Los bonos rebotaron hasta 4% y el riesgo país cayó debajo de los 900 puntos</h3><div class="src">Infobae · Economía</div></div>
+    </a>
+    <a class="card far" href="https://www.infobae.com/teleshow/2026/12/17/wanda-nara-dio-un-importante-anuncio-tras-el-embarazo-de-la-china-suarez-y-mauro-icardi-me-llena-de-orgullo/" target="_blank" rel="noopener">
+      <div class="img"><em>Farándula</em></div>
+      <div class="body"><h3>Wanda Nara será la conductora de El Hormiguero en la Argentina</h3><div class="src">Infobae · Teleshow</div></div>
+    </a>
+  </div>
+</div>
+
+<section id="politica" class="pol">
+  <div class="sh"><h2>Política</h2></div>
+  <div class="grid">
+    <a class="card" href="https://www.infobae.com/politica/2026/12/17/karina-milei-capitalizo-el-triunfo-por-las-paso-y-se-prepara-para-ordenar-el-tablero-electoral-en-las-provincias/" target="_blank" rel="noopener"><div class="img"><em>Política</em></div><div class="body"><h3>Karina Milei capitalizó el triunfo por las PASO y se prepara para ordenar el tablero en las provincias</h3><div class="src">Infobae</div></div></a>
+    <a class="card" href="https://www.infobae.com/politica/2026/12/17/el-gobierno-celebra-el-cierre-del-ano-legislativo-y-se-ilusiona-con-renovar-las-expectativas-para-2027/" target="_blank" rel="noopener"><div class="img"><em>Política</em></div><div class="body"><h3>El Gobierno celebra el cierre del año legislativo y se ilusiona con renovar las expectativas para 2027</h3><div class="src">Infobae</div></div></a>
+    <a class="card" href="https://www.infobae.com/politica/2026/12/17/el-mapa-electoral-rumbo-a-2027-el-nucleo-duro-de-milei-los-limites-del-peronismo-y-el-voto-indeciso/" target="_blank" rel="noopener"><div class="img"><em>Análisis</em></div><div class="body"><h3>El mapa electoral rumbo a 2027: el núcleo duro de Milei, los límites del peronismo y el voto indeciso</h3><div class="src">Infobae</div></div></a>
+    <a class="card" href="https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/" target="_blank" rel="noopener"><div class="img"><em>En vivo</em></div><div class="body"><h3>Sesión del Senado, en vivo: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca</h3><div class="src">La Nación</div></div></a>
+  </div>
+</section>
+
+<section id="economia" class="eco">
+  <div class="sh"><h2>Economía</h2></div>
+  <div class="grid">
+    <a class="card" href="https://www.infobae.com/economia/2026/12/16/dolar-deuda-crisis-externa-y-tension-electoral-los-posibles-riesgos-que-identifico-el-fmi-de-cara-a-2027/" target="_blank" rel="noopener"><div class="img"><em>Economía</em></div><div class="body"><h3>Dólar, deuda y tensión electoral: qué riesgos identificó el FMI para la economía argentina</h3><div class="src">Infobae</div></div></a>
+    <a class="card" href="https://www.infobae.com/economia/2026/12/15/el-riesgo-pais-cayo-tras-el-encuentro-entre-caputo-con-bessent-y-las-acciones-argentinas-subieron-hasta-7-en-wall-street/" target="_blank" rel="noopener"><div class="img"><em>Mercados</em></div><div class="body"><h3>El riesgo país cayó tras el encuentro entre Caputo y Bessent; las acciones subieron hasta 7% en Wall Street</h3><div class="src">Infobae</div></div></a>
+    <a class="card" href="https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/" target="_blank" rel="noopener"><div class="img"><em>Proyecciones</em></div><div class="body"><h3>A cuánto cerrarán el dólar y la inflación en 2026, según los principales analistas</h3><div class="src">Infobae</div></div></a>
+    <a class="card" href="https://www.mdzol.com/politica/2026/12/17/javier-milei-y-el-fin-de-ano-que-cualquier-presidente-envidiaria-2002769.html" target="_blank" rel="noopener"><div class="img"><em>Inflación</em></div><div class="body"><h3>Javier Milei y el fin de año que cualquier presidente envidiaría</h3><p>Con 1,5% en noviembre, la inflación se acerca a sus mínimos de la gestión.</p><div class="src">MDZ</div></div></a>
+  </div>
+</section>
+
+<section id="farandula" class="far">
+  <div class="sh"><h2>Farándula</h2></div>
+  <div class="grid">
+    <a class="card" href="https://www.infobae.com/teleshow/2026/12/17/nacho-viale-hablo-sobre-el-programa-especial-de-mirtha-legrand-ella-quiere-compartir-con-los-suyos/" target="_blank" rel="noopener"><div class="img"><em>Teleshow</em></div><div class="body"><h3>Nacho Viale habló del programa especial de Mirtha Legrand: “Ella quiere compartir con los suyos”</h3><div class="src">Infobae</div></div></a>
+    <a class="card" href="https://www.infobae.com/teleshow/2026/12/13/los-ocho-escandalos-de-2026-que-nadie-pudo-dejar-de-seguir-las-historias-que-mas-agitaron-al-espectaculo/" target="_blank" rel="noopener"><div class="img"><em>Resumen 2026</em></div><div class="body"><h3>Los ocho escándalos de 2026 que nadie pudo dejar de seguir</h3><div class="src">Infobae</div></div></a>
+    <a class="card" href="https://www.infobae.com/teleshow/2026/12/15/el-fuerte-entrenamiento-de-cami-mayan-para-parense-de-manos-iv-te-subestime-un-poco/" target="_blank" rel="noopener"><div class="img"><em>Teleshow</em></div><div class="body"><h3>El fuerte entrenamiento de Cami Mayan para Párense de Manos IV: “Te subestimé un poco”</h3><div class="src">Infobae</div></div></a>
+    <a class="card" href="https://www.infobae.com/teleshow/2026/12/14/la-emocion-de-claudio-caniggia-por-el-embarazo-de-melody-luz-y-alex-saben-lo-que-significan-para-mi/" target="_blank" rel="noopener"><div class="img"><em>Teleshow</em></div><div class="body"><h3>La emoción de Claudio Caniggia por el embarazo de Melody Luz y Alex</h3><div class="src">Infobae</div></div></a>
+  </div>
+</section>
+
+<section id="tecnologia" class="tec">
+  <div class="sh"><h2>Tecnología</h2></div>
+  <div class="grid">
+    <a class="card" href="https://aienews.org/digest/2026-12-17/" target="_blank" rel="noopener"><div class="img"><em>IA</em></div><div class="body"><h3>Google lanza Gemini Live Duplex 1 para conversaciones de IA en tiempo real</h3><div class="src">AI News · resumen del día</div></div></a>
+    <a class="card" href="https://aienews.org/digest/2026-12-17/" target="_blank" rel="noopener"><div class="img"><em>Regulación</em></div><div class="body"><h3>Cuatro estados demandan a Anthropic, OpenAI y otras por “modelos de IA de alto riesgo”</h3><div class="src">AI News · resumen del día</div></div></a>
+    <a class="card" href="https://creati.ai/ai-news/2026-12-16/" target="_blank" rel="noopener"><div class="img"><em>Hardware</em></div><div class="body"><h3>NVIDIA publica Nemotron 3.5, un modelo abierto para enrutar agentes de IA</h3><div class="src">Creati · 16/12</div></div></a>
+    <a class="card" href="https://www.itsitio.com/" target="_blank" rel="noopener"><div class="img"><em>IA</em></div><div class="body"><h3>Google presentó Lyria 4: la IA que crea canciones y edita letras e instrumentos por separado</h3><div class="src">ITSitio</div></div></a>
+  </div>
+</section>
+</main>
+<footer>Portada armada automáticamente a partir de notas de medios. Los títulos, fotos y textos pertenecen a sus autores: tocá cada nota para leerla en su sitio original. Datos de mercado orientativos, no son una recomendación de inversión.</footer>
+<script>
+(function(){
+  var KEY='midiario.read.v1', read={};
+  try{read=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){read={}}
+  function save(){
+    try{
+      var k=Object.keys(read); if(k.length>800){k.sort(function(a,b){return read[a]-read[b]}).slice(0,k.length-800).forEach(function(x){delete read[x]})}
+      localStorage.setItem(KEY,JSON.stringify(read));
+    }catch(e){}
+  }
+  var cards=[].slice.call(document.querySelectorAll('a.card'));
+  function id(c){var h=c.querySelector('h3');return c.getAttribute('href')+'|'+(h?h.textContent.trim():'')}
+  cards.forEach(function(c){
+    var b=document.createElement('span');b.className='badge';c.appendChild(b);c._b=b;
+    c.addEventListener('click',function(){mark(c)});
+    c.addEventListener('auxclick',function(){mark(c)});
+  });
+  function mark(c){read[id(c)]=Date.now();save();paint()}
+  function paint(){
+    var n=0;
+    cards.forEach(function(c){
+      var r=!!read[id(c)];
+      c.classList.toggle('read',r);
+      c._b.textContent=r?'LEÍDA ✓':'NUEVA';
+      if(!r)n++;
+    });
+    var el=document.getElementById('cnt'); if(el) el.textContent=n+' sin abrir de '+cards.length;
+  }
+  var all=document.getElementById('markall');
+  if(all) all.addEventListener('click',function(){cards.forEach(function(c){read[id(c)]=Date.now()});save();paint()});
+  paint();
+})();
+</script>
+</body>
+</html>
