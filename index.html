@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mi Diario · Portada del jueves 17 de diciembre de 2026</title>
 <meta name="description" content="Portada personal de noticias: economía, tecnología, política, deportes y farándula, con indicadores clave de mercados y dólar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4f5f7;--card:#fff;--ink:#14171c;--mut:#5d6673;--line:#e1e4e9;--pol:#1d4ed8;--eco:#0f766e;--far:#c2410c;--tec:#6d28d9;--dep:#b45309;--tint:#eef2f7}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#181b21;--ink:#eef0f3;--mut:#9aa3b0;--line:#2a2f38;--pol:#7aa2ff;--eco:#4fd1c1;--far:#ff9a63;--tec:#b79bff;--dep:#f5b85a;--tint:#20252e}}
@@ -70,6 +72,51 @@ main{max-width:1280px;margin:0 auto;padding:20px 16px 48px}
 .card.read .badge{background:#6b7280}
 .card.read h3{font-weight:600}
 footer{max-width:1120px;margin:0 auto;padding:0 16px 40px;font-size:12px;color:var(--mut)}
+
+/* ===== Estilo editorial: papel, serif con carácter, líneas finas ===== */
+:root{--bg:#f3ede1;--card:#faf6ec;--ink:#1c1a17;--mut:#6b655a;--line:#cfc6b3;--pol:#1f3a6b;--eco:#1f5c4d;--far:#a3401f;--tec:#5a3d7a;--dep:#8a5a12;--tint:#e8e0cf}
+@media (prefers-color-scheme:dark){:root{--bg:#16140f;--card:#1e1b15;--ink:#f1ead9;--mut:#a39b88;--line:#3a352a;--pol:#8fb0ee;--eco:#6fd0b8;--far:#ff9d6e;--tec:#c3a6f0;--dep:#f0bd6a;--tint:#26221a}}
+body{font:17px/1.5 Inter,system-ui,sans-serif}
+.top{background:var(--bg);border-bottom:4px double var(--ink)}
+.brand{padding:22px 0 14px}
+.brand h1{font:900 60px/1 Fraunces,Georgia,serif;letter-spacing:-2px}
+.brand h1 span{font-style:italic;color:var(--far)}
+.brand .date{font:600 12px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.nav{border-top:1px solid var(--ink);gap:20px;padding:6px 0 0}
+.nav button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:8px 2px;font:700 12px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.nav button:hover{background:transparent;border-bottom-color:var(--line)}
+.nav button.on{background:transparent;color:var(--ink);border-bottom-color:var(--ink)}
+.grid{gap:30px 28px}
+.card{background:transparent;border:0;border-top:3px solid var(--c);border-radius:0;box-shadow:none}
+.card:hover{transform:none;box-shadow:none}
+.card:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.head{padding:12px 0 12px}
+.cat{font:800 11px Inter,sans-serif;letter-spacing:.14em}
+.head h3{font:700 24px/1.14 Fraunces,Georgia,serif;letter-spacing:-.4px}
+.head p{font:400 16px/1.45 Inter,sans-serif}
+.img{background:var(--tint)}
+.img img{filter:grayscale(1) contrast(1.06);transition:filter .45s ease}
+.card:hover .img img{filter:none}
+.src{padding:9px 0 0;font:600 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.nophoto{background:var(--tint);border-left:0;padding:0 20px 14px}
+.nophoto .head{padding:18px 0 8px}
+.nophoto .head h3{font:800 30px/1.1 Fraunces,Georgia,serif}
+.nophoto .src{padding:6px 0 0}
+.badge{border-radius:0;background:var(--ink);color:var(--card);font:800 10px Inter,sans-serif;letter-spacing:.1em;bottom:0;right:0;padding:4px 9px}
+.card.read .badge{background:var(--mut)}
+.sh{border-bottom:1px solid var(--ink);padding-bottom:6px;margin-bottom:18px}
+.sh h2{font:900 italic 32px/1 Fraunces,Georgia,serif!important;letter-spacing:-.8px;color:var(--c,var(--ink))}
+.blk>.sh{border-top:4px double var(--ink);border-bottom:1px solid var(--ink);padding-top:10px}
+.ix{border-radius:0;border:0;border-top:3px solid var(--ink);background:transparent;padding:10px 4px}
+.ix b{font:800 26px Fraunces,Georgia,serif}
+.ix .n{font:700 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.pt{border-radius:0;background:transparent}
+.note{border-radius:0;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);background:transparent;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.note button{border-radius:0;border:1px solid var(--ink);background:transparent;text-transform:uppercase;letter-spacing:.08em}
+footer{border-top:4px double var(--ink);padding-top:16px;margin-top:10px}
+#feed:not(.flt) .sz-lead .head h3{font-size:42px;line-height:1.05;letter-spacing:-1px}
+#feed:not(.flt) .sz-wide .head h3{font-size:30px}
+@media (max-width:520px){.brand h1{font-size:44px}.head h3{font-size:22px}#feed .sz-lead .head h3{font-size:30px!important}}
 </style>
 </head>
 <body>
