@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mi Diario · Portada del jueves 17 de diciembre de 2026</title>
+<title>Mi Diario · Portada del viernes 18 de diciembre de 2026</title>
 <meta name="description" content="Portada personal de noticias: economía, tecnología, política, deportes y farándula, con indicadores clave de mercados y dólar.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -132,32 +132,85 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="brand"><h1>Mi <span>Diario</span></h1><div class="date">Jueves 17 de diciembre de 2026 · edición de la noche</div></div>
+  <div class="brand"><h1>Mi <span>Diario</span></h1><div class="date">Viernes 18 de diciembre de 2026 · edición de la mañana</div></div>
   <nav class="nav" id="nav-n"><button class="on" data-f="all">Todo</button><button data-f="eco">Economía</button><button data-f="tec">Tecnología</button><button data-f="pol">Política</button><button data-f="dep">Deportes</button><button data-f="far">Farándula</button></nav>
 </div></header>
 
 <main>
-<div class="note"><span id="stamp">Edición: jueves 17/12/2026 · 23:20 hs · <b id="cnt"></b></span><span class="acts"><button id="markall" type="button">Marcar todo como leído</button></span></div>
+<div class="note"><span id="stamp">Edición: viernes 18/12/2026 · 08:35 hs · <b id="cnt"></b></span><span class="acts"><button id="markall" type="button">Marcar todo como leído</button></span></div>
 
 <section id="mercados" class="mk">
-  <div class="sh" style="--c:var(--ink)"><h2>Indicadores clave</h2><span class="asof" id="mk-asof">S&amp;P 500 y Nasdaq: cierre del 16/12 (Infobae) · Bitcoin: 17/12, 14:00 UTC (Infobae) · Oro: 16/12 (Eurasia Business News) · Dólar blue y BNA: 17/12 (Ámbito, El Cronista) · Riesgo país: cierre del 17/12 (Infobae)</span></div>
+  <div class="sh" style="--c:var(--ink)"><h2>Indicadores clave</h2><span class="asof" id="mk-asof">S&amp;P 500 y Nasdaq: cierre del 16/12 (Infobae) · Bitcoin: 18/12 (Ámbito, Binance) · Oro: 16/12 (Eurasia Business News) · Dólar blue y BNA: 18/12 (Ámbito) · Riesgo país: cierre 17/12 (Infobae)</span></div>
   <div class="idx">
     <div class="ix"><span class="n">S&amp;P 500</span><b>6.974,08</b><span class="up" data-chg="1.17">+1,17%</span></div>
     <div class="ix"><span class="n">Nasdaq Composite</span><b>23.448,50</b><span class="up" data-chg="1.48">+1,48%</span></div>
-    <div class="ix"><span class="n">Bitcoin</span><b>US$ 45.724</b><span class="up" data-chg="3.44">+3,44%</span></div>
+    <div class="ix"><span class="n">Bitcoin</span><b>US$ 44.467</b><span class="mu">18/12 · Binance</span></div>
     <div class="ix"><span class="n">Oro (onza)</span><b>≈ US$ 3.660</b><span class="mu">16/12</span></div>
-    <div class="ix"><span class="n">Dólar blue</span><b>$1.700</b><span class="mu">venta · 17/12</span></div>
-    <div class="ix"><span class="n">Dólar oficial (BNA)</span><b>$1.645</b><span class="mu">venta · 17/12</span></div>
+    <div class="ix"><span class="n">Dólar blue</span><b>$1.695</b><span class="mu">venta · 18/12</span></div>
+    <div class="ix"><span class="n">Dólar oficial (BNA)</span><b>$1.645</b><span class="mu">venta · 18/12</span></div>
     <div class="ix"><span class="n">Riesgo país</span><b>816 pb</b><span class="mu">−62 pb · cierre 17/12</span></div>
   </div>
 </section>
 
-<section id="partidos" class="mk dep">
-  <div class="sh"><h2>Partidos de hoy</h2><span class="asof" id="pt-asof">hoy, hora de Buenos Aires · jueves 17/12</span></div>
-  <table class="pt" id="pt"><tbody><tr><td class="h">16:00</td><td>União de Leiria vs Porto</td><td class="t">Copa de Portugal</td></tr><tr><td class="h">1-3</td><td>Real Ávila vs Real Madrid</td><td class="t">Copa del Rey</td></tr><tr><td class="h">17:00</td><td>Granada vs Athletic Club</td><td class="t">Copa del Rey</td></tr><tr><td class="h">17:00</td><td>Fleetwood Town vs Everton</td><td class="t">Carabao Cup</td></tr><tr><td class="h">17:00</td><td>Panathinaikos vs Brighton</td><td class="t">Conference League</td></tr><tr><td class="h">17:00</td><td>Ajax vs Getafe</td><td class="t">Conference League</td></tr></tbody></table>
+<section id="partidos" class="mk dep" hidden>
+  <div class="sh"><h2>Partidos de hoy</h2><span class="asof" id="pt-asof">hoy, hora de Buenos Aires · viernes 18/12</span></div>
+  <table class="pt" id="pt"><tbody></tbody></table>
 </section>
 
 <div id="feed" class="grid">
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/18/presupuesto-2027-el-senado-aprobo-los-cambios-en-los-fondos-universitarios-y-el-proyecto-vuelve-a-diputados/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>El Senado aprobó el Presupuesto 2027 con cambios y vuelve a Diputados</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/DCBWMOHULVF7PMCUTAJL6AGNRQ.JPG?auth=58d5f0473848a8e40a665cc940133a56937e363b3331942c334a6eeb50e3626b&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/18/el-senado-cambio-el-super-rigi-habra-beneficios-fiscales-a-inversiones-por-mas-de-usd-1000-millones/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>El Senado modificó el Súper RIGI: beneficios fiscales para inversiones de más de USD 1.000 millones</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/UYDHQXU7JFAJFO55H5FP2642KY.jpg?auth=0980f8941abf26ef7db622bdfc2f458ec4cf7becdf198dbfc26e2e4e5ac3292f&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/18/el-senado-aprobo-cinco-tratados-internacionales-y-debatira-el-martes-el-acuerdo-comercial-con-estados-unidos/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>Cinco tratados aprobados en el Senado y acuerdo comercial con EE.UU. en debate el martes</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/HG35LJEB4VDH3NOS3WSYU3AGLQ.jpg?auth=5a0560fb8e601034b8eaf96a86591b6f0175ea9772b0d1368aa58fce7f516ca5&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/18/anthropic-ofrece-hasta-usd-100-millones-para-que-laboratorios-prueben-ideas-biologicas-halladas-por-claude/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>Anthropic ofrece hasta USD 100 millones a laboratorios que prueben ideas biológicas de Claude</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/MV4ULCVSTJABHI7VBCMNNVCJNI.JPG?auth=48304fb971369e8eef769bcfc24584af856cdad96ed032d0d189f50652fc79d4&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/america/mundo/2026/12/18/el-regimen-chino-recurre-a-redes-clandestinas-para-conseguir-los-chips-de-ia-que-estados-unidos-le-prohibe-comprar/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>China recurre a redes clandestinas para conseguir los chips de IA que EE.UU. le prohíbe</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/L5LIEVXLGZEGLOBT4TRMIG5MZM.jpg?auth=61f22587bf7f733d6cfb35c760d4911025ceccde641ad9bba9f3ee7e9b2c5ee4&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/estados-unidos/2026/12/18/amazon-walmart-y-ebay-retiran-juguetes-infantiles-con-chatbots-de-ia-por-contenido-sexual-y-consejos-peligrosos/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>Retiran de Amazon, Walmart y eBay juguetes con chatbots de IA por contenido inadecuado</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/E2VKP4QXDJAHDIAE6DA22VUGPA.jpg?auth=d2af369b4834bd17b39a08b1355159d8889783f0c0fd188926adf5744467ddad&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/17/no-sabemos-como-ni-que-esta-pasando-dentro-de-ellos-ceo-de-anthropic-sobre-los-modelos-de-ia/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>El CEO de Anthropic admite que no se sabe qué ocurre dentro de los modelos de IA</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/UBLFXFTT55GARJM3SBSVURSD4U.JPG?auth=17602c302752a9bb65bc6d8e0036e5719b3dc2cb785226111a540f8a3c0ed781&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card eco nophoto" data-cat="eco" href="https://www.infobae.com/america/agencias/2026/12/18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-su-tercera-alza-en-menos-de-un-ano/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>El Banco de Japón sube la tasa al 1,5%, su tercera alza en menos de un año</h3><p>Una nueva suba de tasas en Japón vuelve a poner la mirada de los mercados sobre la política monetaria global.</p></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card eco nophoto" data-cat="eco" href="https://www.lanacion.com.ar/estados-unidos/wall-street-cierra-en-fuerte-alza-impulsada-por-la-ia-nid17122026/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Wall Street cierra en fuerte alza impulsada por la IA</h3><p>El Nasdaq subió 4,14%, el S&P 500 3,19% y el Dow Jones 2,21% con las tecnológicas al frente.</p></div>
+  <div class="src">La Nación · AFP</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>El riesgo país cayó a 816 puntos y las acciones argentinas se dispararon hasta 8% en Wall Street</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/ITNP4YNVFVCAJKOYD33NUT5FGU.JPG?auth=1c4925d365017c42f75c353ecd3c0c25adcbb4c4c47e2c9cdfcf3407f792114e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://www.infobae.com/america/agencias/2026/12/17/nvidia-repunta-un-10-en-bolsa-ante-la-comparecencia-de-lutnick-y-posibles-planes-millonarios-con-anthropic/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Nvidia se dispara cerca de 10% en Bolsa por la comparecencia de Lutnick y posibles planes con Anthropic</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/FDZVGJC72NDW3N264V2R7YKIVU.jpg?auth=b6232c691cbf32dadb19620bb12c4a3828b56fc8f2cab734e901122c060ba035&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae · EFE</div>
+</a>
 <a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/17/karina-milei-capitalizo-el-triunfo-por-las-paso-y-se-prepara-para-ordenar-el-tablero-electoral-en-las-provincias/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Política</span><h3>Karina Milei capitalizó el triunfo por las PASO y ordena el tablero en las provincias</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/BBTSRC3JZ5H4PDODQCEPGQLWCA.jpg?auth=42bf8e93f67413dd56adce5c87849e8aac6538c21c72c83c127bd70502ebac6c&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
@@ -168,15 +221,30 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/7LIJEMPPOBBXZAZQG7QWSZHZI4.JPG?auth=4f4d467549bb4ffac1dfa54c0131ed325e2fd1e1af6c8c9f5e181d11c5760223&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/17/el-gobierno-busca-habilitar-sesiones-en-enero-para-apurar-la-ley-malvinas-y-evalua-crear-una-situation-room-en-casa-rosada/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>El Gobierno busca habilitar sesiones en enero para acelerar la Ley Malvinas</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/AKMLF5YMKBHE5J26LIX7VQFS5E.jpg?auth=31491438bb584467d32749a6d04a1cae465ee260e795184ae69a108d8caeb452&amp;smart=true&amp;width=1024&amp;height=512&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+<a class="card dep" data-cat="dep" href="https://infobae.com/deportes/2026/12/18/carlos-tevez-revelo-la-peculiar-charla-que-tuvo-con-messi-para-invitarlo-a-su-partido-despedida-mira-que-ya-dije-que-venias" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>Tevez contó cómo invitó a Messi a su partido despedida</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/MOELPZMVNFHDJJQWGM7XWBTNDY.JPG?auth=ac58aa94d4b88e517ac02ce7c62a0c8bc5d663fb007d645f34cff4196e5a3734&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/17/no-sabemos-como-ni-que-esta-pasando-dentro-de-ellos-ceo-de-anthropic-sobre-los-modelos-de-ia/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>El CEO de Anthropic admite que no se sabe qué ocurre dentro de los modelos de IA</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/UBLFXFTT55GARJM3SBSVURSD4U.JPG?auth=17602c302752a9bb65bc6d8e0036e5719b3dc2cb785226111a540f8a3c0ed781&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+<a class="card dep" data-cat="dep" href="https://infobae.com/deportes/2026/12/18/manu-ginobili-con-infobae-la-evolucion-de-sus-hijos-mellizos-en-el-basquet-sus-hobbies-tras-el-retiro-y-la-deuda-que-saldo-con-su-esposa" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>Manu Ginóbili, sobre sus hijos mellizos en el básquet y su vida tras el retiro</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/IRD72WZ26NH43HQ2N6ZWHNXZ5U.png?auth=e0336356a8a1708767f99592d86d5ca98419cdad2fcbeccd612b1cc425cb4ccd&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
+</a>
+<a class="card dep" data-cat="dep" href="https://www.infobae.com/america/agencias/2026/12/17/cronica-el-athletic-club-fulmina-al-granada-en-el-billete-a-octavos-de-la-copa/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>El Athletic Club fulminó al Granada y avanzó a octavos de la Copa del Rey</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/4AODPRJYKBGANGXGMCHU7AFCBM.jpg?auth=98cc0b44c42230f3207c380bd9733d0d7954db96198c774688875b9ea1321f1a&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae · Agencias</div>
+</a>
+<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/18/marcelo-tinelli-se-despidio-de-dale-match-con-la-visita-de-sus-hijas-y-de-su-novia-agata-lescano-gracias-por-tanto-amor/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Farándula</span><h3>Tinelli se despidió de Dale Match junto a sus hijas y Ágata Lescano</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/HFXUENJHTNE3TOUYJBCJAOVSHQ.png?auth=b76ebf8eff5f0d1c282155373a3bf18157b191c84486025be025476bbf8aedc3&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/17/nacho-viale-hablo-sobre-el-programa-especial-de-mirtha-legrand-ella-quiere-compartir-con-los-suyos/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Farándula</span><h3>Nacho Viale habló del programa especial de Mirtha Legrand</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/76YZDLGHPFFWPNAPVOTLOAD7WU.jpg?auth=fcff2ef90818009ee62c51c1f5d2f03c7a2b3230774749a2bc56aa089356410a&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae · Teleshow</div>
 </a>
 <a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/17/asi-es-1-un-modelo-para-robots-hagan-tareas-humanas-por-un-largo-tiempo/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Tecnología</span><h3>π1, el modelo de IA pensado para que los robots hagan tareas humanas</h3></div>
@@ -193,38 +261,19 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">TechCrunch</div>
 </a>
-<a class="card eco nophoto" data-cat="eco" href="https://www.lanacion.com.ar/estados-unidos/wall-street-cierra-en-fuerte-alza-impulsada-por-la-ia-nid17122026/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Wall Street cierra en fuerte alza impulsada por la IA</h3><p>El Nasdaq subió 4,14%, el S&P 500 3,19% y el Dow Jones 2,21% con las tecnológicas al frente.</p></div>
-  <div class="src">La Nación · AFP</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>El riesgo país cayó a 816 puntos y las acciones argentinas se dispararon hasta 8% en Wall Street</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/ITNP4YNVFVCAJKOYD33NUT5FGU.JPG?auth=1c4925d365017c42f75c353ecd3c0c25adcbb4c4c47e2c9cdfcf3407f792114e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://www.infobae.com/america/agencias/2026/12/17/nvidia-repunta-un-10-en-bolsa-ante-la-comparecencia-de-lutnick-y-posibles-planes-millonarios-con-anthropic/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Nvidia se dispara cerca de 10% en Bolsa por la comparecencia de Lutnick y posibles planes con Anthropic</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/FDZVGJC72NDW3N264V2R7YKIVU.jpg?auth=b6232c691cbf32dadb19620bb12c4a3828b56fc8f2cab734e901122c060ba035&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae · EFE</div>
-</a>
 <a class="card eco nophoto" data-cat="eco" href="https://www.infobae.com/america/agencias/2026/12/16/el-petroleo-brent-se-recupera-tras-la-caida-de-ayer-y-cierra-en-8618-dolares/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Economía</span><h3>El Brent cerró en US$ 86,18 tras recuperarse de la caída previa</h3><p>El crudo rebotó después de haber tocado mínimos desde agosto.</p></div>
   <div class="src">Infobae · EFE</div>
 </a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/17/milei-acepto-una-propuesta-de-pedro-rosemblat-y-le-concedera-una-entrevista-en-vivo/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>Milei aceptó dar una entrevista en vivo a Pedro Rosemblat</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/YMLLTQVWYFBKFCD7YBWENKCDNA.jpg?auth=2165b528b661b5300dc305ecfa8d441e8bd53b9b6395006e6de32a56318769c9&amp;smart=true&amp;width=1024&amp;height=512&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/16/apple-no-solo-es-la-empresa-mas-valiosa-le-saca-una-diferencia-record-a-sus-perseguidores/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Apple estira a un récord su ventaja como empresa más valiosa del mundo</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/Q4LGX5XAWJEA7BVBP2C2FAEBTY.JPG?auth=eb16724132610cd8f3fbd763a4270d6f289d684c710a3c8be2e54c840d7047c9&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/17/milei-encara-el-2027-con-mas-oxigeno-todos-los-ojos-de-la-casa-rosada-estan-en-las-definiciones-de-kicillof/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>Milei encara 2027 con más oxígeno y la Casa Rosada mira lo que defina Kicillof</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/FTTSHOVBDNAXZMJZK4VVENE364.jpg?auth=f3af6c1127961e57533575668148cbac44ef9ef2801397e78a09b5730d6cc186&amp;smart=true&amp;width=1024&amp;height=512&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/17/wall-street-sube-con-fuerza-y-le-da-impulso-positivo-a-las-acciones-argentinas/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Wall Street sube con fuerza y empuja a las acciones argentinas</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/ON2C7M53RNAFLFA7Q7YUMMJNXU.JPG?auth=b1698b440924d6df717146d1b0c674167a832ef37b8fc1f2932d485a25405c97&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
-</a>
-<a class="card dep" data-cat="dep" href="https://www.infobae.com/america/agencias/2026/12/17/cronica-el-athletic-club-fulmina-al-granada-en-el-billete-a-octavos-de-la-copa/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>El Athletic Club fulminó al Granada y avanzó a octavos de la Copa del Rey</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/4AODPRJYKBGANGXGMCHU7AFCBM.jpg?auth=98cc0b44c42230f3207c380bd9733d0d7954db96198c774688875b9ea1321f1a&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae · Agencias</div>
 </a>
 <a class="card dep nophoto" data-cat="dep" href="https://www.infobae.com/espana/agencias/2026/12/17/1-3-el-real-madrid-se-toma-en-serio-la-copa-y-supera-al-avila-tirando-de-oficio/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Deportes</span><h3>El Real Madrid superó 3-1 al Real Ávila y sigue en la Copa del Rey</h3><p>Con un equipo de suplentes, el conjunto blanco sacó el pase a octavos con solidez.</p></div>
@@ -235,15 +284,35 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/BFP2N7SFUNF53NORTCRTJDCG7M.jpg?auth=035efa2a732ec5e0edaa1f1794bd639ff86ee060fb0829bd67282303ba8986ff&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/17/nacho-viale-hablo-sobre-el-programa-especial-de-mirtha-legrand-ella-quiere-compartir-con-los-suyos/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Farándula</span><h3>Nacho Viale habló del programa especial de Mirtha Legrand</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/76YZDLGHPFFWPNAPVOTLOAD7WU.jpg?auth=fcff2ef90818009ee62c51c1f5d2f03c7a2b3230774749a2bc56aa089356410a&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae · Teleshow</div>
+<a class="card dep" data-cat="dep" href="https://www.infobae.com/deportes/2026/12/17/manipularon-un-torneo-completo-y-recibieron-un-castigo-ejemplar-el-caso-que-sacude-al-mundo-del-tenis/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>Manipularon un torneo de tenis completo y recibieron un castigo ejemplar</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/4LEJ4ALVXNGN7GSBBBROQQWV3M.jpg?auth=e285f5753d027fbd43d134c994e710855857f88928017ad8d32b7a2179c09d35&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
 </a>
 <a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/17/mirtha-legrand-se-despide-de-la-television-cuando-sera-su-ultimo-programa-y-quienes-participaran/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Farándula</span><h3>Mirtha Legrand se despide de la televisión: cuándo es su último programa</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/5I6JG6ENZBFE7C3KCXUR2UKCSU.jpg?auth=f6b1142a6de596ddfd420283fc6136f1b830fbbd1a05c133590a270c4d0fa459&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae · Teleshow</div>
+</a>
+<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/17/jimena-baron-se-bautizo-a-los-39-anos-y-revelo-el-recorrido-espiritual-que-la-llevo-a-tomar-esa-decision/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Farándula</span><h3>Jimena Barón se bautizó a los 39 y contó su recorrido espiritual</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/JXUFWRP7KRHWDID6DC2F276F44.png?auth=ae85811c292f66f2e0fda623592b4043f3b6207d9859d9a205fa433f5cc4d72f&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae · Teleshow</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/17/el-gobierno-busca-habilitar-sesiones-en-enero-para-apurar-la-ley-malvinas-y-evalua-crear-una-situation-room-en-casa-rosada/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>El Gobierno busca habilitar sesiones en enero para acelerar la Ley Malvinas</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/AKMLF5YMKBHE5J26LIX7VQFS5E.jpg?auth=31491438bb584467d32749a6d04a1cae465ee260e795184ae69a108d8caeb452&amp;smart=true&amp;width=1024&amp;height=512&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/17/milei-acepto-una-propuesta-de-pedro-rosemblat-y-le-concedera-una-entrevista-en-vivo/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>Milei aceptó dar una entrevista en vivo a Pedro Rosemblat</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/YMLLTQVWYFBKFCD7YBWENKCDNA.jpg?auth=2165b528b661b5300dc305ecfa8d441e8bd53b9b6395006e6de32a56318769c9&amp;smart=true&amp;width=1024&amp;height=512&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/17/milei-encara-el-2027-con-mas-oxigeno-todos-los-ojos-de-la-casa-rosada-estan-en-las-definiciones-de-kicillof/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>Milei encara 2027 con más oxígeno y la Casa Rosada mira lo que defina Kicillof</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/FTTSHOVBDNAXZMJZK4VVENE364.jpg?auth=f3af6c1127961e57533575668148cbac44ef9ef2801397e78a09b5730d6cc186&amp;smart=true&amp;width=1024&amp;height=512&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
 </a>
 <a class="card tec" data-cat="tec" href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Tecnología</span><h3>Mistral lanza dos modelos nuevos para disputarle a China el terreno de la IA abierta</h3></div>
@@ -260,24 +329,18 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/DXS6U5J77BFZDLBZ6HBEFWJJTU.JPG?auth=b11fd9580188a5e6ea0841084c480161cf5446f520ad6f4fc1569fbce44b4319&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/16/apple-no-solo-es-la-empresa-mas-valiosa-le-saca-una-diferencia-record-a-sus-perseguidores/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Apple estira a un récord su ventaja como empresa más valiosa del mundo</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/Q4LGX5XAWJEA7BVBP2C2FAEBTY.JPG?auth=eb16724132610cd8f3fbd763a4270d6f289d684c710a3c8be2e54c840d7047c9&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/17/wall-street-sube-con-fuerza-y-le-da-impulso-positivo-a-las-acciones-argentinas/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Wall Street sube con fuerza y empuja a las acciones argentinas</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/ON2C7M53RNAFLFA7Q7YUMMJNXU.JPG?auth=b1698b440924d6df717146d1b0c674167a832ef37b8fc1f2932d485a25405c97&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
 <a class="card eco" data-cat="eco" href="https://www.infobae.com/estados-unidos/2026/12/17/nvidia-consigue-algo-de-oxigeno-en-wall-street-ante-una-posible-compra-de-chips-por-anthropic/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Economía</span><h3>Nvidia respira en Wall Street ante una posible compra de chips por parte de Anthropic</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/GOVMTTKDRRHBXMAI26UR5OXH24.png?auth=6643eb5d1ff12b8cb79a48666e0a6c77d37bc1722b99cbf4b25efbf9973a7f4e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card dep" data-cat="dep" href="https://www.infobae.com/deportes/2026/12/17/manipularon-un-torneo-completo-y-recibieron-un-castigo-ejemplar-el-caso-que-sacude-al-mundo-del-tenis/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>Manipularon un torneo de tenis completo y recibieron un castigo ejemplar</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/4LEJ4ALVXNGN7GSBBBROQQWV3M.jpg?auth=e285f5753d027fbd43d134c994e710855857f88928017ad8d32b7a2179c09d35&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+<a class="card eco nophoto" data-cat="eco" href="https://www.infobae.com/america/agencias/2026/12/17/la-inteligencia-artificial-motor-y-freno-de-wall-street-en-2026/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>La inteligencia artificial, motor y freno de Wall Street en 2026</h3><p>Un repaso del año bursátil, marcado por el entusiasmo y las dudas sobre la IA.</p></div>
+  <div class="src">Infobae · EFE</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/17/el-apoyo-explicito-de-estados-unidos-y-el-cumplimiento-de-una-meta-clave-impulsaron-la-fuerte-baja-del-riesgo-pais/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Respaldo de EE.UU. y una meta cumplida: por qué se desplomó el riesgo país</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/NCKRWZLTJ5EC7NS6BPN2FAEEEM.jpeg?auth=bb5456ac1209ca6fb5d2d2206e8c1e38b3059b968c9a3c9aa297f095ac97e07e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
 <a class="card dep nophoto" data-cat="dep" href="https://www.infobae.com/espana/agencias/2026/12/17/la-jornada-17-en-5-nombres-mbappe-adeyemi-toni-martinez-paco-lopez-y-giraldez/" target="_blank" rel="noopener">
@@ -289,63 +352,18 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/XULWKIMEABCVPDJNZBK2NWONPE.JPG?auth=7cfed4ec5b7e8bfbcfacebf7ca2c3f396db00284d626ce48105d95cd27f5626e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/17/jimena-baron-se-bautizo-a-los-39-anos-y-revelo-el-recorrido-espiritual-que-la-llevo-a-tomar-esa-decision/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Farándula</span><h3>Jimena Barón se bautizó a los 39 y contó su recorrido espiritual</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/JXUFWRP7KRHWDID6DC2F276F44.png?auth=ae85811c292f66f2e0fda623592b4043f3b6207d9859d9a205fa433f5cc4d72f&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae · Teleshow</div>
+<a class="card dep nophoto" data-cat="dep" href="https://www.infobae.com/america/agencias/2026/12/16/1-6-el-real-madrid-golea-al-roma-pero-el-tropiezo-del-barca-le-condena-a-los-octavos/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>El Real Madrid goleó a la Roma, pero el tropiezo del Barça lo condena a los octavos</h3><p>El 6-1 en Roma no alcanzó para evitar que el Barcelona quede relegado a los octavos de la Champions.</p></div>
+  <div class="src">Infobae</div>
 </a>
 <a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/17/el-significativo-nombre-que-estarian-evaluando-mauro-icardi-y-la-china-suarez-para-su-bebe-sea-hombre-o-sea-mujer/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Farándula</span><h3>Qué nombre evaluarían Mauro Icardi y la China Suárez para su bebé</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/OTFC3L6RMNES5GOBATQ6G3NNBM.jpg?auth=4a2467b4926220fb2a54732b35f818a37998464b3eb524e93ca616b83b51d79c&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae · Teleshow</div>
 </a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>Senado en vivo: avanza el debate por el Presupuesto 2027, la Ley Hojarasca y el Súper RIGI</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/GYQ7ATWB5RDW7CNRRVBV7GI2GE.jpeg?auth=b3c0da8e3e9f448e75c2815250cc461953e0620991956cab853661dc3df5632c&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/17/el-gobierno-obtuvo-su-reforma-electoral-y-cree-que-el-nuevo-escenario-favorecera-a-la-reeleccion-de-milei/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>El Gobierno obtuvo su reforma electoral y cree que el nuevo escenario favorecerá a la reelección de Milei</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/RENRGY7FI5BXRLWLF3VVPD77CI.jpeg?auth=5e050450ca1dada6bd8b968077e81df6656d709b1ce8da12a1a04ac0fc6203ce&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae · Política</div>
-</a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/17/el-senado-sesiona-para-modificar-el-presupuesto-2027-y-el-super-rigi-que-regresaran-a-diputados/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>El Senado se reúne para retocar el Presupuesto 2027 y el Súper RIGI, que volverán a Diputados</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/MQYONBENWNFAROBEHLLCXXGXWI.JPG?auth=ed8710e8796e58df6caa1dc8a78acd10237cf8e2d9d790a94b71fcbafb0dd5ce&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/17/microsoft-y-amazon-firmaron-el-pacto-de-seguridad-en-inteligencia-artificial-de-donald-trump/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>Microsoft y Amazon firmaron el pacto de seguridad en IA impulsado por Trump</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/RSI662Z2Z5FRJCKUPM7O2L44XY.JPG?auth=1ac0067575e76944513a7e63a08623fc64d6a68cc95e72fb67cdaf4adba40b0e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card tec" data-cat="tec" href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>Frontier labs aren’t opening up their AI chatbots to user safety testing</h3></div>
-  <div class="img"><img src="https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">TechCrunch</div>
-</a>
-<a class="card tec" data-cat="tec" href="https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>Suno’s new Spin lets users remix AI music without writing prompts</h3></div>
-  <div class="img"><img src="https://techcrunch.com/wp-content/uploads/2026/12/Suno_Spin_Presskit_Hero.jpg?resize=1200,675" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">TechCrunch</div>
-</a>
-<a class="card eco nophoto" data-cat="eco" href="https://www.infobae.com/america/agencias/2026/12/17/la-inteligencia-artificial-motor-y-freno-de-wall-street-en-2026/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>La inteligencia artificial, motor y freno de Wall Street en 2026</h3><p>Un repaso del año bursátil, marcado por el entusiasmo y las dudas sobre la IA.</p></div>
-  <div class="src">Infobae · EFE</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/17/el-apoyo-explicito-de-estados-unidos-y-el-cumplimiento-de-una-meta-clave-impulsaron-la-fuerte-baja-del-riesgo-pais/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Respaldo de EE.UU. y una meta cumplida: por qué se desplomó el riesgo país</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/NCKRWZLTJ5EC7NS6BPN2FAEEEM.jpeg?auth=bb5456ac1209ca6fb5d2d2206e8c1e38b3059b968c9a3c9aa297f095ac97e07e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://www.infobae.com/estados-unidos/2026/12/16/las-acciones-tecnologicas-impulsan-a-wall-street-a-su-mejor-jornada-en-casi-un-mes/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Las tecnológicas llevan a Wall Street a su mejor día en casi un mes</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/26G6Q54V4VFTXI6EE2KDU3QP3I.JPG?auth=43f989ca69a67ff876c8b2e8bc21cbe3fe0562cef3229b07a3bd7b163f17763a&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card dep nophoto" data-cat="dep" href="https://www.infobae.com/america/agencias/2026/12/16/1-6-el-real-madrid-golea-al-roma-pero-el-tropiezo-del-barca-le-condena-a-los-octavos/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>El Real Madrid goleó a la Roma, pero el tropiezo del Barça lo condena a los octavos</h3><p>El 6-1 en Roma no alcanzó para evitar que el Barcelona quede relegado a los octavos de la Champions.</p></div>
-  <div class="src">Infobae</div>
+<a class="card far nophoto" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/17/wanda-nara-dio-un-importante-anuncio-tras-el-embarazo-de-la-china-suarez-y-mauro-icardi-me-llena-de-orgullo/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Farándula</span><h3>Wanda Nara será la conductora de El Hormiguero en la Argentina</h3></div>
+  <div class="src">Infobae · Teleshow</div>
 </a>
 <a class="card dep nophoto" data-cat="dep" href="https://www.infobae.com/espana/agencias/2026/12/17/alcaraz-logra-6-titulos-y-su-mejor-promedio-de-victorias-en-su-primer-ano-sin-ferrero/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Deportes</span><h3>Alcaraz cerró el año con 6 títulos y su mejor promedio de victorias, ya sin Ferrero</h3><p>El español hizo balance de su primera temporada lejos de su histórico entrenador.</p></div>
@@ -355,28 +373,9 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="head"><span class="cat">Deportes</span><h3>Los Lakers ganaron en Minnesota por 121-118 con un Doncic de 31 puntos en el primer cuarto</h3><p>Triunfo a domicilio de Los Ángeles en la NBA, otra vez con el esloveno como figura.</p></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card far nophoto" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/17/wanda-nara-dio-un-importante-anuncio-tras-el-embarazo-de-la-china-suarez-y-mauro-icardi-me-llena-de-orgullo/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Farándula</span><h3>Wanda Nara será la conductora de El Hormiguero en la Argentina</h3></div>
-  <div class="src">Infobae · Teleshow</div>
-</a>
-<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/17/a-dos-dias-de-su-boda-con-rodrigo-de-paul-tini-stoessel-mostro-como-transita-la-cuenta-regresiva/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Farándula</span><h3>Cuenta regresiva para la boda de Tini Stoessel y Rodrigo De Paul</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/3DK7YWXAXFGTDPOHBMQ53WTAUQ.png?auth=d54088536487ff029f802085c03da0212a75c8b739a00431893ab2a647d73162&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
 <a class="card dep" data-cat="dep" href="https://www.infobae.com/deportes/2026/12/16/sigue-la-polemica-en-la-formula-1-tras-la-renuncia-del-director-de-ferrari-por-que-hamilton-habria-sido-el-factor-principal-de-su-salida/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Deportes</span><h3>Sigue la polémica en la F1 por la renuncia del director de Ferrari y el rol de Hamilton</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/BYPYFENP5KYQK7E3CTUKI6YJJA.jpg?auth=afea880432fe4f8ba0acd23208dd303781143ad870d8df7855abe140aba9f362&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card dep" data-cat="dep" href="https://infobae.com/deportes/2026/12/15/nunca-me-va-a-hablar-una-ex-figura-del-barcelona-revelo-como-lo-sorprendio-messi-el-dia-en-el-que-rompio-el-hielo" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>Una ex figura del Barcelona contó cómo Messi rompió el hielo con él</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/SAMXMGTWMMC37HHBKW5R6ILZBU.jpg?auth=75d580ea1ef5032a4d3234a5aadb1b819b8eee064ee1ecd1c8fe7a84dd36522a&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card dep" data-cat="dep" href="https://www.infobae.com/deportes/2026/12/14/tras-ser-campeon-los-refuerzos-que-buscara-river-plate-para-afrontar-la-copa-libertadores-2027/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>Los refuerzos que buscará River para afrontar la Copa Libertadores 2027</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/V7XHSORB2NAGHIHQHSNU4KOJIA.JPG?auth=6e33080f5563f24b19ed5c709fc4189f094adba567d6f3dab8a693871a6b7e96&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
 </div>
