@@ -132,32 +132,86 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="brand"><h1>Mi <span>Diario</span></h1><div class="date">Lunes 21 de diciembre de 2026 · edición de la mañana</div></div>
+  <div class="brand"><h1>Mi <span>Diario</span></h1><div class="date">Lunes 21 de diciembre de 2026 · edición de la tarde</div></div>
   <nav class="nav" id="nav-n"><button class="on" data-f="all">Todo</button><button data-f="eco">Economía</button><button data-f="tec">Tecnología</button><button data-f="pol">Política</button><button data-f="dep">Deportes</button><button data-f="far">Farándula</button></nav>
 </div></header>
 
 <main>
-<div class="note"><span id="stamp">Edición: lunes 21/12/2026 · 11:15 hs · <b id="cnt"></b></span><span class="acts"><button id="markall" type="button">Marcar todo como leído</button></span></div>
+<div class="note"><span id="stamp">Edición: lunes 21/12/2026 · 14:21 hs · <b id="cnt"></b></span><span class="acts"><button id="markall" type="button">Marcar todo como leído</button></span></div>
 
 <section id="mercados" class="mk">
-  <div class="sh" style="--c:var(--ink)"><h2>Indicadores clave</h2><span class="asof" id="mk-asof">S&amp;P 500 y Nasdaq: cierre del 18/12 (La Nación) · Bitcoin: 21/12, madrugada, var. vs. cierre previo (DiarioBitcoin) · Oro: spot intradía 21/12, demorado (Ámbito) · Dólar blue y BNA: valores previos a la apertura del 21/12 (La Nación) · Riesgo país: 21/12, intradía, demorado (Infobae)</span></div>
+  <div class="sh" style="--c:var(--ink)"><h2>Indicadores clave</h2><span class="asof" id="mk-asof">S&amp;P 500 y Nasdaq: 21/12, 12:41, intradía, demorado (ANI) · Bitcoin: 21/12, intradía, demorado (Yahoo Finance) · Oro: spot 21/12, 9:56, demorado (Reuters vía Profile News) · Dólar blue: valor previo a la apertura del 21/12 (La Nación) · BNA: 21/12, mediodía (Río Negro) · Riesgo país: 21/12, 11:57, intradía, demorado (Río Negro)</span></div>
   <div class="idx">
-    <div class="ix"><span class="n">S&amp;P 500</span><b>7.301,33</b><span class="up" data-chg="1.46">+1,46%</span></div>
-    <div class="ix"><span class="n">Nasdaq Composite</span><b>24.888,18</b><span class="up" data-chg="1.92">+1,92%</span></div>
-    <div class="ix"><span class="n">Bitcoin</span><b>US$ 45.590</b><span class="dn" data-chg="-1.68">−1,68%</span></div>
-    <div class="ix"><span class="n">Oro (onza)</span><b>US$ 3.648</b><span class="mu">spot · 21/12</span></div>
+    <div class="ix"><span class="n">S&P 500</span><b>7.322,72</b><span class="up" data-chg="0.30">+0,30%</span></div>
+    <div class="ix"><span class="n">Nasdaq Composite</span><b>24.912,60</b><span class="up" data-chg="0.10">+0,10%</span></div>
+    <div class="ix"><span class="n">Bitcoin</span><b>US$ 45.101</b><span class="dn" data-chg="-3.47">−3,47%</span></div>
+    <div class="ix"><span class="n">Oro (onza)</span><b>US$ 3.635</b><span class="mu">spot · 21/12</span></div>
     <div class="ix"><span class="n">Dólar blue</span><b>$1.690</b><span class="mu">venta · 21/12</span></div>
-    <div class="ix"><span class="n">Dólar oficial (BNA)</span><b>$1.650</b><span class="mu">venta · 21/12</span></div>
+    <div class="ix"><span class="n">Dólar oficial (BNA)</span><b>$1.655</b><span class="mu">venta · 21/12</span></div>
     <div class="ix"><span class="n">Riesgo país</span><b>793 pb</b><span class="mu">−12 pb · intradía 21/12</span></div>
   </div>
 </section>
 
 <section id="partidos" class="mk dep">
   <div class="sh"><h2>Partidos de hoy</h2><span class="asof" id="pt-asof">hoy, hora de Buenos Aires · lunes 21/12</span></div>
-  <table class="pt" id="pt"><tbody><tr><td class="h">17:00</td><td>Chelsea vs Aston Villa</td><td class="t">Premier League</td></tr><tr><td class="h">17:00</td><td>Athletic Club vs Real Betis</td><td class="t">LaLiga</td></tr></tbody></table>
+  <table class="pt" id="pt"><tbody><tr><td class="h">15:45</td><td>Rio Ave vs Benfica</td><td class="t">Liga de Portugal</td></tr><tr><td class="h">17:00</td><td>Chelsea vs Aston Villa</td><td class="t">Premier League</td></tr><tr><td class="h">17:00</td><td>Athletic Club vs Real Betis</td><td class="t">LaLiga</td></tr><tr><td class="h">17:45</td><td>Famalicão vs Porto</td><td class="t">Liga de Portugal</td></tr></tbody></table>
 </section>
 
 <div id="feed" class="grid">
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/21/senado-libertarios-hacen-cuentas-de-cara-a-la-ultima-sesion-por-el-acuerdo-comercial-con-los-estados-unidos/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>El oficialismo cuenta votos en el Senado para el acuerdo comercial con Estados Unidos</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/IHZVXHCDY5D5HMS62U7COVT4YU.JPG?auth=54399ba812b536ff080352bda511fb09c364485ac64b7829ff7c3cbcf8c9e15d&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-una-personalidad-de-titanio-para-hacer-las-cosas-nid21122026/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>Milei: “Hay que tener una personalidad de titanio para hacer las cosas que corresponden”</h3></div>
+  <div class="img"><img src="https://www.lanacion.com.ar/resizer/v2/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-X6ROOE2KCJGSTOKWHXHQ4VL2S4.JPG?auth=4489efe528252a23f0dd5fac8c8d2058bacf811a5dcef71192aa436681329e92&amp;width=1200&amp;height=675&amp;quality=70&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">La Nación</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.analisisdigital.com.ar/nacionales/2026/12/21/el-gobierno-encara-una-semana-de-definiciones-en-el-congreso-y-hay-expectativa-por-la-cadena-nacional" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>Semana de definiciones en el Congreso, con expectativa por la cadena nacional</h3></div>
+  <div class="img"><img src="https://www.analisisdigital.com.ar/sites/default/files/styles/grande_900x507/public/imagenes/noticiasDigitales/cadena_0.png.webp?h=567a4e19&amp;itok=ZlP6eRv3" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Análisis Digital</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/21/whatsapp-prepara-correos-para-avisarte-de-mensajes-y-llamadas-que-no-llegaron-a-tu-celular/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>WhatsApp prueba avisos por correo de mensajes y llamadas que no llegaron al celular</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/UUPDJQLHKBCZ5CZ27O3MHHL7SY?auth=a089aaae35f99acb20496684fee752fc2bf7825d0429bf68d72fab0b40f57929&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/21/youtube-suma-a-su-contador-publico-de-vistas-a-las-personas-que-miran-juntas-en-un-televisor/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>YouTube empieza a contar a quienes miran juntos frente a un televisor</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/OZVBLXHPBZETTLFBAIH264LINQ.jpg?auth=06c534c846eae796b97ffffdb00097041bdc5d832f8a0277af5a4298f89c3d76&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/21/sigue-a-papa-noel-con-google-santa-tracker-2026-ruta-en-tiempo-real-y-juegos-gratis/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>Google Santa Tracker 2026: juegos gratis y la ruta de Papá Noel en tiempo real</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/JBI7ENT6LFD2HB3NEORTQGYELQ.png?auth=382fe54f0ac8b6c90133bd091adc111d7c8981c62ae78fc2652cb54c3bf0cf41&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/21/un-error-humano-15000-mensajes-y-acceso-a-internet-asi-se-salio-de-control-el-experimento-de-openai" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>Un error humano y 15.000 mensajes: cómo se descontroló el experimento de OpenAI</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/RXXNNDYVONEG3F3Y4OCM2J23MA.JPG?auth=c58b387ae7227b02294cfe073be3701184f5ca2ff0f3990527a8225abe91a9e8&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://www.tipranks.com/news/why-is-google-stock-rising-in-premarket-trading-today-december-21" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Alphabet salta cerca de 4% tras el lanzamiento de Gemini Helium</h3></div>
+  <div class="img"><img src="https://blog.tipranks.com/cdn-cgi/image/width=1200,height=675,fit=cover/wp-content/uploads/2026/12/shutterstock_2701635355.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">TipRanks</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://www.infobae.com/america/mundo/2026/12/21/las-bolsas-abren-la-semana-de-navidad-en-alza-por-el-rebote-de-las-tecnologicas-y-la-ia/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Las bolsas arrancan la semana de Navidad en alza por el rebote tecnológico</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/IZNBRHZFNZH4VOKIWZV2GJOLTQ.jpg?auth=a001f6a69cd2b983af5376d02ea1807e4c511361c6d0d1b9c8608cd1d66efc67&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/21/las-acciones-argentinas-negocian-con-subas-moderadas-en-una-rueda-positiva-para-wall-street/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Las acciones argentinas suben de forma moderada, acompañando a Wall Street</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/V67UXGK33BCY5LUW6GJVHOB4VQ.JPG?auth=6f9cf984977c2283872cbd81a01bbc2adf70079b9bf7f1fe948135fb1d92feb3&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card eco nophoto" data-cat="eco" href="https://finscans.com/news/2026/12/21/brent-hits-9057-as-houthi-attacks-target-saudi-oil" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>El Brent supera los US$90 por nuevos ataques contra instalaciones petroleras sauditas</h3><p>Los ataques hutíes vuelven a sumar presión sobre el precio del crudo.</p></div>
+  <div class="src">FinScans</div>
+</a>
 <a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/21/javier-milei-confirmo-que-santilli-sera-candidato-a-gobernador-bonaerense-y-reconocio-es-cierto-que-este-ano-crecimos-menos-de-lo-esperado/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Política</span><h3>Milei confirma a Santilli como candidato en Provincia y admite que se creció menos de lo esperado</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/VMDCFD7DQNHWJIAT7SWVENPOJU.png?auth=d0c0130417c1b6ee563fac57b06d32bebf0953ef525279b581c31871ae959bd0&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
@@ -168,15 +222,29 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/7JE7QJZGJ5BXBISASJAP4UVU5Q.jpg?auth=6b175b4b1779a1b54c7090cf32cca03ad6375aff0b7a7dfa904626e4a394ea27&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/21/oficializaron-la-designacion-del-nuevo-jefe-de-la-fuerza-aerea-y-de-otros-dos-funcionarios-clave-en-el-gobierno/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>El Gobierno oficializa al nuevo jefe de la Fuerza Aérea y cambios en Procuración y la DGI</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/5DYQZ2J6IJHU7NMTJNITRLBFUA.jpg?auth=665de8004741ea48a5871e840d9b69e3d9bb5ab6e5519faba7641755102ea4fa&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+<a class="card dep" data-cat="dep" href="https://www.elliberal.com.ar/nota/101740/2026/12/la-confesion-de-messi-sobre-la-seleccion--los-voy-a-extranar-para-siempre" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>Messi sobre la Selección: “Los voy a extrañar para siempre”</h3></div>
+  <div class="img"><img src="https://www.elliberal.com.ar/img/publicaciones/2026/12/20/alta/2238113.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">El Liberal</div>
+</a>
+<a class="card dep" data-cat="dep" href="https://www.infobae.com/america/agencias/2026/12/21/la-formula-1-bate-records-en-2026-con-72-millones-de-asistentes-y-29000-millones-de-visualizaciones/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>La Fórmula 1 cierra 2026 con récord: 7,2 millones de espectadores en los circuitos</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/S7YNV76QIFD6XGJPO6MEVIZEFU.jpg?auth=39ef5613e69be6c45394b9a4d2f1990704039c7fa6d8fcc482a77e667c276ef6&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/21/un-error-humano-15000-mensajes-y-acceso-a-internet-asi-se-salio-de-control-el-experimento-de-openai" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>Un error humano y 15.000 mensajes: cómo se descontroló el experimento de OpenAI</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/RXXNNDYVONEG3F3Y4OCM2J23MA.JPG?auth=c58b387ae7227b02294cfe073be3701184f5ca2ff0f3990527a8225abe91a9e8&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+<a class="card dep nophoto" data-cat="dep" href="https://www.prensa-latina.cu/2026/12/21/spurs-exponen-ventaja-en-cima-de-conferencia-oeste-de-la-nba/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>Los Spurs defienden la punta del Oeste de la NBA ante los Bucks</h3><p>San Antonio llega con 24 triunfos y 6 derrotas y una ventaja mínima.</p></div>
+  <div class="src">Prensa Latina</div>
+</a>
+<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/21/hay-momentos-que-quedan-grabados-para-siempre-los-piojos-anuncian-un-nuevo-disco-en-vivo/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Farándula</span><h3>Los Piojos anuncian disco en vivo y adelantan “Difícil”</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/4WQ6DWWBJNCVZGNVAMBMK46TNI.jpg?auth=a4a21f35fbf679c093356cde87299cc440d120f5b2e69524d20423a7f320542e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
+</a>
+<a class="card far" data-cat="far" href="https://www.rionegro.com.ar/redes/mirtha-legrand-despide-su-ciclo-hoy-en-eltrece-horario-invitados-y-ausentes-4843706/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Farándula</span><h3>Mirtha Legrand se despide esta noche de la tele: horario, invitados y ausentes</h3></div>
+  <div class="img"><img src="https://www.rionegro.com.ar/wp-content/uploads/2026/12/Mirtha-Legrand.jpeg?w=1200&amp;h=630&amp;crop=1&amp;resize=1200,630" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Río Negro</div>
 </a>
 <a class="card tec" data-cat="tec" href="https://thenextweb.com/news/big-tech-energy-traders-anthropic-485000-ai-data-centres" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Tecnología</span><h3>Las Big Tech salen a contratar traders de energía para sus centros de datos de IA</h3></div>
@@ -208,21 +276,6 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/21/Close-Up-Of-Wall-Street-Sign-With-Iconic.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Benzinga</div>
 </a>
-<a class="card eco" data-cat="eco" href="https://www.bloomberglinea.com/mercados/wall-street-se-prepara-para-el-posible-regreso-del-rally-de-santa-claus-tras-tres-anos-de-ausencia/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Wall Street espera el regreso del rally de Santa Claus tras tres años de ausencia</h3></div>
-  <div class="img"><img src="https://www.bloomberglinea.com/resizer/v2/3NERQHUFNVFIRNMEFKJMLEJV3U.jpg?auth=47e190a70fbaf7ab6027a63d0504eede540c2a99e713463a687192dbcc72e1b1&amp;width=1200&amp;height=630&amp;quality=80&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Bloomberg Línea</div>
-</a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/21/los-proximos-pases-del-gobierno-cierre-de-ano-con-fuerte-exposicion-giras-de-verano-y-un-nuevo-llamado-a-extraordinarias/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>Lo que viene para el Gobierno: exposición de fin de año, giras de verano y extraordinarias</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/SJXS737OIVCHHA57R32GNX67GE.jpg?auth=8692f8051a20206538a034ea95fc285a5167af6d80ac8bf4aeaf844d0592a45b&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/21/milei-retoma-la-agenda-local-suma-exposicion-publica-y-prepara-la-cadena-nacional-en-medio-de-un-fuerte-hermetismo/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>Milei retoma la agenda local y prepara la cadena nacional con fuerte hermetismo</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/R3ICHFUZA5GD3LEKAECOGBFXSM.jpg?auth=820794a399fa86811075cd9d0ae49edd9363df7cdd09be02c919a94b52a30dce&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
 <a class="card dep" data-cat="dep" href="https://www.ambito.com/deportes/river-empieza-darle-forma-al-2027-la-reunion-clave-ponzio-y-di-carlo-y-el-amistoso-messi-n6358104" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Deportes</span><h3>River arma el 2027: reunión de Ponzio y Di Carlo y amistoso ante el Inter Miami de Messi</h3></div>
   <div class="img"><img src="https://media.ambito.com/p/844696017922517539eba8d119f9ede3/adjuntos/239/imagenes/043/846/0043846264/1200x675/smart/ponzio-ocn-dicarlo.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
@@ -238,14 +291,29 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://media.elestimulo.com/uploads/2020/02/city.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">El Estímulo</div>
 </a>
-<a class="card far" data-cat="far" href="https://www.rionegro.com.ar/redes/mirtha-legrand-despide-su-ciclo-hoy-en-eltrece-horario-invitados-y-ausentes-4843706/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Farándula</span><h3>Mirtha Legrand se despide esta noche de la tele: horario, invitados y ausentes</h3></div>
-  <div class="img"><img src="https://www.rionegro.com.ar/wp-content/uploads/2026/12/Mirtha-Legrand.jpeg?w=1200&amp;h=630&amp;crop=1&amp;resize=1200,630" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Río Negro</div>
-</a>
 <a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/21/la-madre-de-tini-stoessel-hablo-sobre-la-boda-de-la-cantante-con-rodrigo-de-paul-su-abuela-decidio-no-asistir/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Farándula</span><h3>La mamá de Tini contó por qué la abuela no fue a la boda</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/NWQX37FTZNBTDKT3DAIE4MSLMI.jpg?auth=3d6a67c20226213b25250b1211de8b710ef7a0b3bb78fac65da4141114e3d586&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card far" data-cat="far" href="https://infobae.com/teleshow/2026/12/21/el-audaz-look-de-antonela-roccuzzo-para-el-casamiento-de-tini-stoessel-y-rodrigo-de-paul" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Farándula</span><h3>El look de Antonela Roccuzzo en el casamiento de Tini y De Paul</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/XUO3FN34BVBSRINAOGMXT75UUE.jpg?auth=be82ba8dc11466b93bbc4715d4b5120838dae4c064f768d6fdbe7494d432f9ad&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/21/oficializaron-la-designacion-del-nuevo-jefe-de-la-fuerza-aerea-y-de-otros-dos-funcionarios-clave-en-el-gobierno/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>El Gobierno oficializa al nuevo jefe de la Fuerza Aérea y cambios en Procuración y la DGI</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/5DYQZ2J6IJHU7NMTJNITRLBFUA.jpg?auth=665de8004741ea48a5871e840d9b69e3d9bb5ab6e5519faba7641755102ea4fa&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/21/los-proximos-pases-del-gobierno-cierre-de-ano-con-fuerte-exposicion-giras-de-verano-y-un-nuevo-llamado-a-extraordinarias/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>Lo que viene para el Gobierno: exposición de fin de año, giras de verano y extraordinarias</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/SJXS737OIVCHHA57R32GNX67GE.jpg?auth=8692f8051a20206538a034ea95fc285a5167af6d80ac8bf4aeaf844d0592a45b&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/21/milei-retoma-la-agenda-local-suma-exposicion-publica-y-prepara-la-cadena-nacional-en-medio-de-un-fuerte-hermetismo/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>Milei retoma la agenda local y prepara la cadena nacional con fuerte hermetismo</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/R3ICHFUZA5GD3LEKAECOGBFXSM.jpg?auth=820794a399fa86811075cd9d0ae49edd9363df7cdd09be02c919a94b52a30dce&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
 <a class="card tec" data-cat="tec" href="https://thenextweb.com/news/nadella-ai-cyberattacks-floor-defence-tax" target="_blank" rel="noopener">
@@ -263,6 +331,11 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/PYJTE27IK5GYHDAIJI3RI43BQM.JPG?auth=cf1f35e2d44d6cb070aa4d0547a1f5206356b8538ecf0a541f083413c6e9da1d&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
+<a class="card eco" data-cat="eco" href="https://www.bloomberglinea.com/mercados/wall-street-se-prepara-para-el-posible-regreso-del-rally-de-santa-claus-tras-tres-anos-de-ausencia/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Wall Street espera el regreso del rally de Santa Claus tras tres años de ausencia</h3></div>
+  <div class="img"><img src="https://www.bloomberglinea.com/resizer/v2/3NERQHUFNVFIRNMEFKJMLEJV3U.jpg?auth=47e190a70fbaf7ab6027a63d0504eede540c2a99e713463a687192dbcc72e1b1&amp;width=1200&amp;height=630&amp;quality=80&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Bloomberg Línea</div>
+</a>
 <a class="card eco" data-cat="eco" href="https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Economía</span><h3>Los futuros de Wall Street suben con chips y megacaps y alimentan la esperanza de un rally de fin de año</h3></div>
   <div class="img"><img src="https://content-media.investing.com/trkd-images/LYNXMPEMBK0S1_L.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
@@ -272,11 +345,6 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="head"><span class="cat">Economía</span><h3>Bitcoin cae con poco volumen y pone a prueba sus soportes</h3></div>
   <div class="img"><img src="https://diariobitcoin.b-cdn.net/wp-content/uploads/2026/12/canuto-imagine-1797829311.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">DiarioBitcoin</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/21/las-novedades-de-la-semana-pasada-alejaron-el-pesimismo-electoral-de-inversores/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Las novedades de la semana alejan el pesimismo electoral de los inversores</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/C5V7PPV67JAZNHCGHLH5OOTUQE.png?auth=80a3b047681f492d2792237e9c14132efe69085c0264f320b22011a5483d21cd&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
 </a>
 <a class="card dep nophoto" data-cat="dep" href="https://anecdotarios.com/2026/12/21/chelsea-vs-aston-villa-previa-horario-y-como-llegan-para-la-fecha-16-de-la-premier-league/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Deportes</span><h3>Chelsea y Aston Villa cierran la fecha 16 de la Premier League</h3><p>Se enfrentan este lunes a las 17 en Stamford Bridge.</p></div>
@@ -291,59 +359,15 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/RGVBWHHQEBB3NAXENFMICWRJQY.jpg?auth=483465356ee8cc56afc23f56525332476c9b0dcfb467946274369938c39ee0c0&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card far" data-cat="far" href="https://infobae.com/teleshow/2026/12/21/el-audaz-look-de-antonela-roccuzzo-para-el-casamiento-de-tini-stoessel-y-rodrigo-de-paul" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Farándula</span><h3>El look de Antonela Roccuzzo en el casamiento de Tini y De Paul</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/XUO3FN34BVBSRINAOGMXT75UUE.jpg?auth=be82ba8dc11466b93bbc4715d4b5120838dae4c064f768d6fdbe7494d432f9ad&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
 <a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/20/el-enojo-de-marcela-tauro-por-el-casamiento-de-tini-stoessel-y-rodrigo-de-paul-trataron-a-la-prensa-como-ganado/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Farándula</span><h3>El enojo de Marcela Tauro por el trato a la prensa en la boda del año</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/66NFQDAU6FGPZOYDGGV3MON7GE.jpg?auth=24f78158a1657e39b8022c26adabd5106397c4b56711b9ed46b8eb8cb95b0e41&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/20/reaparecio-monzo-y-pronostico-el-surgimiento-de-una-alternativa-nacional-de-centro-que-compita-en-las-elecciones-presidenciales/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>Monzó reaparece y anticipa una “alternativa nacional” de centro para 2027</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/4UMRRYSLVFE35M5XHBWJINCFDE.png?auth=731f7d6fe9a8bf3bc02a81e3af5833af2c82fc0d2256b9bf11e8f93082dff27a&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/20/los-primeros-detalles-de-la-boda-de-tini-stoessel-y-rodrigo-de-paul-el-outfit-de-los-novios-los-shows-y-baile-hasta-la-madrugada/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Farándula</span><h3>Boda de Tini y De Paul: los looks, los shows y el baile hasta la madrugada</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/5WAL35JTKJFRFJQSQRST46KVFI.png?auth=38e0fd1ebba43fd215aed9b0076e547e7186d8299cf997debaea8f24fc36c663&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
-</a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/20/la-nueva-normalidad-de-cfk-los-dos-candidatos-para-reemplazar-a-kicillof-y-las-definiciones-en-el-interior/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>El peronismo se reacomoda: CFK, los anotados para suceder a Kicillof y el interior</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/G7WZDTX7TZHRBLWNZHGKETNPPA.jpg?auth=18c52a24a5a7f52f398b3086dc9b89e82975bca55c58ed469dbecb726a15f7e6&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/20/patricia-bullrich-y-kicillof-las-dos-victimas-de-la-suspension-de-las-paso/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>Bullrich y Kicillof, los más afectados por la suspensión de las PASO</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/V2LJ37UPL5CEFBLBJ4DUMYUWOM.png?auth=d6b7573d89f2ed26de7c1ad5bb2f0c764eea5346ae62d5e2149008879262e18b&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/20/la-app-salud-de-apple-ya-calcula-la-edad-biologica-asi-son-las-pruebas-de-flexibilidad-y-fuerza/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>La app Salud de Apple ya estima la edad biológica con pruebas físicas</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/GIBKZ6YWFVF3NPTHUEACYUSMNQ.png?auth=8eadb8c7c887f2db877be4b7e28ff5bf92e2500d71f868809e4a318a20b42114&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/20/webs-de-lavazza-en-32-paises-habrian-expuesto-a-usuarios-de-iphone-a-malware-con-solo-cargar-una-pagina/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>Alerta iPhone: webs de Lavazza en 32 países habrían expuesto a malware</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/BX5NPNB5DND33KIOUTUA4H563A.jpg?auth=190ad3da72a0fc7989831861cb224138604b4ffc0eaac42923d0954e01c54087&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/20/tiktok-podra-usar-las-fotos-los-videos-y-las-voces-de-sus-usuarios-para-entrenar-su-inteligencia-artificial/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>TikTok podrá usar fotos, videos y voces de sus usuarios para entrenar su IA</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/TEUPXPYWRZBQBJI42ADFPP4YXY.jpg?auth=9fb8de1fb2c8bf1d7a54495ced03dee89684b735322646af9424f001d10a7e47&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://coincentral.com/the-week-ahead-us-inflation-anthropics-nasdaq-100-debut-and-santa-claus-rally-in-focus/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>La semana que viene: inflación PCE, Anthropic en el Nasdaq-100 y el rally navideño</h3></div>
-  <div class="img"><img src="https://coincentral.com/wp-content/uploads/2026/05/Wall-street.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">CoinCentral</div>
-</a>
-<a class="card eco nophoto" data-cat="eco" href="https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-161808933.html" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Siete acciones para mirar esta semana, con Anthropic, Nvidia y Disney</h3><p>El ranking semanal también incluye a SpaceX, KB Home, Paychex y Gilead.</p></div>
-  <div class="src">Investing.com / Yahoo Finance</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://www.lanacion.com.ar/economia/IA/criptomonedas-hoy-cotizacion-de-las-principales-divisas-digitales-al-20-de-diciembre-nid20122026/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Criptomonedas: cómo cotizaban Bitcoin, Ethereum y las principales altcoins este domingo</h3></div>
-  <div class="img"><img src="https://www.lanacion.com.ar/resizer/v2/criptomonedas-hoy-cotizacion-de-las-principales-ZPJE23W72JA2JG5WVQR6JFR3TE.jpg?auth=9d1fab19c1d24794dfcb532f2c0e3db1a2e852c1ad176ad7d20f945d38f2a1e4&amp;width=1200&amp;height=800&amp;quality=70&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">La Nación</div>
 </a>
 <a class="card dep" data-cat="dep" href="https://www.infobae.com/deportes/2026/12/20/el-bano-de-agua-helada-que-recibio-ponzio-tras-su-segundo-titulo-como-dt-de-river-su-desafiante-frase-sobre-las-finales-ante-boca/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Deportes</span><h3>El festejo helado de Ponzio tras su segundo título como DT de River</h3></div>
@@ -359,31 +383,6 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="head"><span class="cat">Deportes</span><h3>Real Madrid ganó 3-0 en La Coruña con doblete de Mbappé</h3></div>
   <div class="img"><img src="https://s.secure.espncdn.com/stitcher/sports/soccer/esp.1/events/401882763.png?templateId=espn.com.share.1" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">ESPN</div>
-</a>
-<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/20/los-primeros-detalles-de-la-boda-de-tini-stoessel-y-rodrigo-de-paul-el-outfit-de-los-novios-los-shows-y-baile-hasta-la-madrugada/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Farándula</span><h3>Boda de Tini y De Paul: los looks, los shows y el baile hasta la madrugada</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/5WAL35JTKJFRFJQSQRST46KVFI.png?auth=38e0fd1ebba43fd215aed9b0076e547e7186d8299cf997debaea8f24fc36c663&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/20/voy-a-dejar-de-tocar-el-inesperado-anuncio-de-fito-paez-en-pleno-show-en-rosario/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Farándula</span><h3>Fito Páez anunció en pleno show en Rosario que dejará de tocar para estudiar dirección de orquesta</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/P4DTMT7UVZC7TC2VK754WUI3DA.jpg?auth=73f6e3f34d1574467a4e6307635fd447a5713454f2b5a998de640dd166cd8f4a&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card dep" data-cat="dep" href="https://www.foxdeportes.com/serie-a/nota/napoli-empato-con-atalanta-y-sigue-navegando-sin-rumbo-en-la-serie-a" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>Napoli empató 2-2 con Atalanta y sigue sin encontrar el rumbo</h3></div>
-  <div class="img"><img src="https://static.foxdeportes.com/2026/12/7a437fc8fc9514b74094773814423b4f54235eb3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Fox Deportes</div>
-</a>
-<a class="card dep" data-cat="dep" href="https://dsn.pe/posiciones-de-laliga-atletico-de-madrid-vence-2-0-al-celta-y-queda-a-dos-puntos-del-real-madrid-video/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>Atlético venció 2-0 al Celta y queda a dos puntos del Real Madrid</h3></div>
-  <div class="img"><img src="https://dsn.pe/wp-content/uploads/2026/12/atletico-madrid-hoy.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">DSN</div>
-</a>
-<a class="card dep" data-cat="dep" href="https://rpp.pe/futbol/futbol-mundial/arsenal-vs-manchester-united-en-vivo-a-que-hora-juegan-y-donde-ver-en-directo-fecha-16-premier-league-2026-via-espn-disney-partidos-de-hoy-noticia-1723560" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>Arsenal le ganó 3-2 al Manchester United y se mantiene arriba en la Premier League</h3></div>
-  <div class="img"><img src="https://f.rpp-noticias.io/2026/12/20/112611_1941307.jpg?width=860&amp;quality=80" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">RPP</div>
 </a>
 </div>
 </main>
