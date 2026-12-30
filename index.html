@@ -132,36 +132,86 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="brand"><h1>Mi <span>Diario</span></h1><div class="date">Miércoles 30 de diciembre de 2026 · edición de la mañana</div></div>
+  <div class="brand"><h1>Mi <span>Diario</span></h1><div class="date">Miércoles 30 de diciembre de 2026 · edición de la tarde</div></div>
   <nav class="nav" id="nav-n"><button class="on" data-f="all">Todo</button><button data-f="eco">Economía</button><button data-f="tec">Tecnología</button><button data-f="pol">Política</button><button data-f="dep">Deportes</button><button data-f="far">Farándula</button></nav>
 </div></header>
 
 <main>
-<div class="note"><span id="stamp">Edición: miércoles 30/12/2026 · 11:25 hs · <b id="cnt"></b></span><span class="acts"><button id="markall" type="button">Marcar todo como leído</button></span></div>
+<div class="note"><span id="stamp">Edición: miércoles 30/12/2026 · 14:35 hs · <b id="cnt"></b></span><span class="acts"><button id="markall" type="button">Marcar todo como leído</button></span></div>
 
 <section id="mercados" class="mk">
-  <div class="sh" style="--c:var(--ink)"><h2>Indicadores clave</h2><span class="asof" id="mk-asof">Wall Street: cierre del 29/12 (S&amp;P 500 y Nasdaq Composite; EFE vía Infobae) · Oro: cierre 29/12 (EFE vía Infobae) · Bitcoin: 30/12, mañana (Infobae) · Dólar blue: 30/12 (La Nación) · Dólar BNA: 30/12 (La Nación) · Riesgo país: 30/12 (Infobae, JP Morgan)</span></div>
+  <div class="sh" style="--c:var(--ink)"><h2>Indicadores clave</h2><span class="asof" id="mk-asof">Wall Street: cierre del 29/12 (S&amp;P 500 y Nasdaq Composite; EFE vía Infobae) · Oro: cierre 29/12 (EFE vía Infobae) · Bitcoin: 30/12, intradía, demorado (Ámbito) · Dólar blue: 30/12 (La Nación) · Dólar BNA: 30/12 (La Nación) · Riesgo país: 30/12, tarde (Infobae, JP Morgan)</span></div>
   <div class="idx">
     <div class="ix"><span class="n">S&P 500</span><b>7.393</b><span class="dn" data-chg="-0.34">-0,34%</span></div>
     <div class="ix"><span class="n">Nasdaq Composite</span><b>24.936</b><span class="dn" data-chg="-0.62">-0,62%</span></div>
-    <div class="ix"><span class="n">Bitcoin</span><b>US$ 48.628</b><span class="mu">30/12 · mañana</span></div>
+    <div class="ix"><span class="n">Bitcoin</span><b>US$ 48.000</b><span class="up" data-chg="0.7">+0,7%</span></div>
     <div class="ix"><span class="n">Oro (onza)</span><b>US$ 3.554</b><span class="mu">cierre 29/12 · -1,35%</span></div>
     <div class="ix"><span class="n">Dólar blue</span><b>$1.720</b><span class="mu">venta · 30/12</span></div>
     <div class="ix"><span class="n">Dólar oficial (BNA)</span><b>$1.655</b><span class="mu">venta · 30/12</span></div>
-    <div class="ix"><span class="n">Riesgo país</span><b>803 pb</b><span class="mu">30/12 · Infobae</span></div>
+    <div class="ix"><span class="n">Riesgo país</span><b>809 pb</b><span class="mu">30/12 · Infobae</span></div>
   </div>
 </section>
 
 <section id="partidos" class="mk dep">
   <div class="sh"><h2>Partidos de hoy</h2><span class="asof" id="pt-asof">hoy, hora de Buenos Aires · miércoles 30/12</span></div>
-  <table class="pt" id="pt"><tbody><tr><td class="h">16:30</td><td>Fulham vs Arsenal</td><td class="t">Premier League</td></tr></tbody></table>
+  <table class="pt" id="pt"><tbody><tr><td class="h">16:30</td><td>Fulham vs Arsenal</td><td class="t">Premier League</td></tr><tr><td class="h">16:30</td><td>Manchester United vs Sunderland</td><td class="t">Premier League</td></tr></tbody></table>
 </section>
 
 <div id="feed" class="grid">
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/30/el-gobierno-convoco-a-negociar-los-salarios-estatales-ate-reclamo-500000-de-suma-fija/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>El Gobierno convocó a negociar salarios estatales y ATE reclamó una suma fija de $500.000</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/FDKQ3ALQRVCBFADIKDBM76GKAI.jfif?auth=bbb1208edcb7ae1200951fa1192e166fa2e19efa7b1ac54b7e88e209fe19a3c4&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/30/paritarias-bajo-nuevas-reglas-el-gobierno-limito-los-aumentos-a-empleados-publicos-al-presupuesto-vigente/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>Paritarias con nuevas reglas: aumentos a estatales limitados al Presupuesto vigente</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/EFZ4WSC7GBAHDLC7RDV6WMJURQ.jpg?auth=f8692e5202487db9517265cffcb5d03893dd84119894d3e3bb03f834c81d92ed&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
 <a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/30/la-intervencion-de-la-libertad-avanza-en-chubut-los-motivos-de-la-decision-y-el-alcance-de-la-rebelion-interna/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Política</span><h3>La Libertad Avanza interviene el partido en Chubut: los motivos y el alcance de la rebelión interna</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/FJBZM3EM3JA4BDLQVUMMWE4QXU.jpeg?auth=cdde2f93ae1b86205c4bd30d2250560e5ac1da0c87e61390e9a78b220bb62d00&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/30/oracle-prepara-usd-15700-millones-para-los-chips-de-openai/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>Oracle buscaría un préstamo de US$15.700 millones para los chips de OpenAI</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/3TLODEPX3FGIHNO4VVOTFTN47U.png?auth=d046036f5fc0a7af8e3e2376b202a4dbae6246cd0dc9697a24e8c3c67d39c5be&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/30/microsoft-advierte-que-crear-una-ia-mas-inteligente-no-garantiza-una-sociedad-mejor/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>Microsoft advierte que una IA más inteligente no garantiza una sociedad mejor</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/GA3RPZOFPBEQ3LQMBB7E7TALZY.jpg?auth=821ad76188611c2eb1b994f9dbbaa26944060e00ef259c80b64774f57389ff43&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/30/gemini-podria-responder-tus-preguntas-sin-conexion-a-internet-la-novedad-que-prepara-google/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>Google prepara un Gemini que responda sin conexión a internet</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/SGBURPFDUVANLDJYWCICUYHUOE.jpg?auth=5f36b0a52673a3ae0fd3c4d6986517bc5f4408a36d57fb1f25a5f27ca3d0fccc&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/30/openai-lanzo-una-ia-que-detecta-fallas-en-routers-y-telefonos-y-prueba-ataques/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Tecnología</span><h3>OpenAI lanzó una IA que detecta fallas en routers y teléfonos y prueba ataques</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/4BVMDKLUSRGPHPGNZGPTNKUMTA.png?auth=9d5468248c9f3de50fcf901f2b94cbd511fdff234ac4bba44e26e47c34bf088f&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/30/minima-baja-para-las-acciones-y-los-bonos-argentinos-mientras-el-riesgo-pais-sube-por-cuarto-dia/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Acciones y bonos argentinos con leve baja y el riesgo país sube por cuarto día seguido</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/3DCZGIYQKNCLTPSV3UXLFI2XA4.JPG?auth=49cfe16fb2f36f35206771ac72764c67f28b8abf38dd51a8c1b0d34bc293b0a3&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://www.ambito.com/finanzas/bitcoin-ensaya-un-rebote-y-se-mantiene-us48000-la-espera-las-actas-la-fed-n6360891" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Bitcoin intenta un rebote y se sostiene en US$48.000 a la espera de las actas de la Fed</h3></div>
+  <div class="img"><img src="https://media.ambito.com/p/98a4ebf8c202e5191362668a4dcd6a02/adjuntos/239/imagenes/042/953/0042953725/bitcoin-moneda-cripto.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Ámbito</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/30/los-cinco-factores-que-explican-la-suba-del-riesgo-pais-y-complican-la-recuperacion-de-la-argentina/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Cinco factores explican la suba del riesgo país y complican la recuperación argentina</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/MUYDL6BTJVH2XEO2FAOUAL3GZA.jpg?auth=a99e75218801032a6add171ac4f6347db717e1e4edf05adff56709ec73cf626e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://www.bloomberglinea.com/mercados/las-materias-primas-ganadoras-y-perdedoras-en-un-2026-convulso-para-el-petroleo-oro-cobre-y-agro/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Materias primas 2026: el petróleo lideró las subas, mientras el oro y la plata corrigieron</h3></div>
+  <div class="img"><img src="https://www.bloomberglinea.com/resizer/v2/WWJF6RRHHFAWTBQOIZIDYALVWU.jpeg?auth=8cb343542fc4469ccd9a7efd19b6a6a364644802570dad8464ae893bf69dd58a&amp;width=1200&amp;height=630&amp;quality=80&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Bloomberg Línea</div>
 </a>
 <a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/30/preocupacion-en-la-libertad-avanza-por-un-posible-efecto-chubut-a-menos-de-un-ano-de-las-elecciones/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Política</span><h3>Preocupa en el oficialismo un posible «efecto Chubut» a menos de un año de las elecciones</h3></div>
@@ -173,9 +223,29 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/6WEGJDPPWRCDTE5ZPN3DOWVUME.jpg?auth=05fcb57bfd1a5bdf446e29e7f5c6ef5c6608372e646bbdc9ee5b058424dc80db&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/30/openai-lanzo-una-ia-que-detecta-fallas-en-routers-y-telefonos-y-prueba-ataques/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>OpenAI lanzó una IA que detecta fallas en routers y teléfonos y prueba ataques</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/4BVMDKLUSRGPHPGNZGPTNKUMTA.png?auth=9d5468248c9f3de50fcf901f2b94cbd511fdff234ac4bba44e26e47c34bf088f&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+<a class="card dep" data-cat="dep" href="https://www.infobae.com/mexico/deportes/2026/12/30/manchester-united-vs-sunderland-cuando-y-donde-ver-en-mexico-el-encuentro-de-la-premier-league/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>Manchester United recibe al Sunderland en Old Trafford por la Premier League</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/5SK2K2UY4FCNDP6Z2Q7S2REZYA.png?auth=60f8413d388c9f81522833eb6ce7c6ec6c762a0b355dc5a085d03e84af5b3a00&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card dep" data-cat="dep" href="https://www.infobae.com/deportes/2026/12/22/comienza-la-renovacion-en-river-plate-la-figura-que-deja-el-plantel-y-los-otros-jugadores-que-podrian-irse/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>Arranca la renovación en River: la figura que se va y los otros que podrían salir</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/5TYQJOBSNNBIXORPKOEXTN6RK4.JPG?auth=006c83906c84fadfcd21e1de07892f14e84612fb955509d6fd8868cdb377761e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card dep" data-cat="dep" href="https://www.infobae.com/deportes/2026/12/20/una-increible-maniobra-de-franco-colapinto-fue-elegida-como-la-mejor-del-ano-para-la-formula-1/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Deportes</span><h3>Una maniobra de Colapinto fue elegida como la mejor del año en la Fórmula 1</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/YALGBSBLBFENDOWVZW2DMJITVE.jpg?auth=0fd4f330e8046d4d4f65002fc7e3b0f4ab5f34f3f35854bba3c4f2b2b46b12e1&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/29/wanda-nara-confirmo-su-compromiso-con-martin-migueles-si-a-todo/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Farándula</span><h3>Wanda Nara confirmó su compromiso con Martín Migueles</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/EP4F6B5QEBEIVPYIE7Z4LOHFGM.png?auth=24fa333a24ea0c88b57655fc51b38fc0a051d06067b05e1d1e5b19164f145aff&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card far" data-cat="far" href="https://www.infobae.com/teleshow/2026/12/30/emanuel-ortega-hablo-de-una-posible-reconciliacion-con-julieta-prandi-por-algo-se-empieza/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Farándula</span><h3>Emanuel Ortega habló de una posible reconciliación con Julieta Prandi</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/AXG3NFBTNZD3NC2ZGQX3HWCVYM.jpg?auth=1e7583b9a4a453aa88665f91592c2e9ee54942df1f8fb49d4b044ddcb8fb2c5e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
 <a class="card tec" data-cat="tec" href="https://www.infobae.com/estados-unidos/2026/12/30/un-hacker-robo-codigo-fuente-de-gemini-en-navidad-y-google-tardo-dias-en-revelarlo-lo-que-se-llevo-y-lo-que-aun-se-desconoce/" target="_blank" rel="noopener">
@@ -193,16 +263,6 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/K45UTB35DNAJBKIYAWCMRQVVTA.JPG?auth=88e48734ec2f35e803a9acf0824035c6c8105ad136ed13e8ba176daf97605df8&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/30/los-cinco-factores-que-explican-la-suba-del-riesgo-pais-y-complican-la-recuperacion-de-la-argentina/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Cinco factores explican la suba del riesgo país y complican la recuperación argentina</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/MUYDL6BTJVH2XEO2FAOUAL3GZA.jpg?auth=a99e75218801032a6add171ac4f6347db717e1e4edf05adff56709ec73cf626e&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://www.bloomberglinea.com/mercados/las-materias-primas-ganadoras-y-perdedoras-en-un-2026-convulso-para-el-petroleo-oro-cobre-y-agro/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Materias primas 2026: el petróleo lideró las subas, mientras el oro y la plata corrigieron</h3></div>
-  <div class="img"><img src="https://www.bloomberglinea.com/resizer/v2/WWJF6RRHHFAWTBQOIZIDYALVWU.jpeg?auth=8cb343542fc4469ccd9a7efd19b6a6a364644802570dad8464ae893bf69dd58a&amp;width=1200&amp;height=630&amp;quality=80&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Bloomberg Línea</div>
-</a>
 <a class="card eco" data-cat="eco" href="https://www.ambito.com/finanzas/bitcoin-cae-moderacion-llega-us48000-y-acumula-44-caida-el-2026-n6360602" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Economía</span><h3>Bitcoin ronda los US$48.000 y acumula una caída de 44% en 2026</h3></div>
   <div class="img"><img src="https://media.ambito.com/p/691929ad18eb550092b79bf17802e90d/adjuntos/239/imagenes/042/903/0042903966/bitcoin-cripto.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
@@ -213,15 +273,9 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.bloomberglinea.com/resizer/v2/ZKGGZ5I5PNGFNHCJHBYPYM22DM.jpg?auth=2e4bd162fb1497f96ffb2c27df3e68f36f29abe6a294fbbdb422c7c85de030cb&amp;width=1200&amp;height=630&amp;quality=80&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Bloomberg Línea</div>
 </a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/29/la-junta-electoral-bonaerense-insistio-en-que-el-gobierno-de-kicillof-acelere-la-reforma-de-los-plazos-electorales/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>La Junta Electoral bonaerense pide a Kicillof acelerar la reforma de los plazos electorales</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/TUWQTMFNWZEW7P5JHRIYSW7T2U.jpg?auth=ab2fdc240dfd8c73510d9952ecc5a928c898d2307a26a2646a60e731d77b2b69&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card pol" data-cat="pol" href="https://www.ambito.com/politica/javier-milei-llego-eeuu-reunirse-donald-trump-medio-la-ofensiva-contra-cuba-n6360516" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>Milei llegó a Estados Unidos para reunirse con Trump en medio de la ofensiva contra Cuba</h3></div>
-  <div class="img"><img src="https://media.ambito.com/p/b70d585b1e9efdb5fbef0ff226534721/adjuntos/239/imagenes/043/677/0043677596/milei-trump-.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Ámbito</div>
+<a class="card eco nophoto" data-cat="eco" href="https://www.infobae.com/america/agencias/2026/12/29/wall-street-cierra-en-rojo-tras-bajar-las-tecnologicas-y-subir-el-rendimiento-de-los-bonos/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Wall Street cierra en rojo por la caída de las tecnológicas y la suba del rendimiento de los bonos</h3><p>El S&amp;P 500 cedió 0,34% y el Nasdaq 0,62% en una rueda marcada por las tensiones globales.</p></div>
+  <div class="src">Infobae (agencias)</div>
 </a>
 <a class="card dep nophoto" data-cat="dep" href="https://www.infobae.com/espana/agencias/2026/12/29/alcaraz-sinner-y-las-lesiones-zverev-numero-uno/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Deportes</span><h3>Alcaraz, Sinner y las lesiones: Zverev cierra el año como número uno</h3><p>Un repaso del cierre de temporada en el ranking del tenis masculino.</p></div>
@@ -247,6 +301,21 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/L34QELAV75CE5MSS7ZZELTHLEA.png?auth=5bac325691a9d8a37d7d415fd47679135978f40bb62d343254677f09820ec334&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/29/la-junta-electoral-bonaerense-insistio-en-que-el-gobierno-de-kicillof-acelere-la-reforma-de-los-plazos-electorales/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>La Junta Electoral bonaerense pide a Kicillof acelerar la reforma de los plazos electorales</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/TUWQTMFNWZEW7P5JHRIYSW7T2U.jpg?auth=ab2fdc240dfd8c73510d9952ecc5a928c898d2307a26a2646a60e731d77b2b69&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.ambito.com/politica/javier-milei-llego-eeuu-reunirse-donald-trump-medio-la-ofensiva-contra-cuba-n6360516" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>Milei llegó a Estados Unidos para reunirse con Trump en medio de la ofensiva contra Cuba</h3></div>
+  <div class="img"><img src="https://media.ambito.com/p/b70d585b1e9efdb5fbef0ff226534721/adjuntos/239/imagenes/043/677/0043677596/milei-trump-.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Ámbito</div>
+</a>
+<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/29/prorrogaron-nuevamente-la-intervencion-del-enacom/" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Política</span><h3>El Gobierno prorrogó por un año más la intervención del ENACOM</h3></div>
+  <div class="img"><img src="https://www.infobae.com/resizer/v2/CFUCDB2ZBVDFFM2AODEXCN7PXQ.png?auth=b8469e2137673e012a0293039e7345c82249a7eede34d4cc423b0378ac9899c1&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Infobae</div>
+</a>
 <a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/30/oxford-desarrolla-herramienta-de-ia-que-detecta-inflamacion-del-corazon-antes-de-que-provoque-un-infarto/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Tecnología</span><h3>Oxford crea una IA que detecta inflamación cardíaca antes de que derive en infarto</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/HOQOHDMDWVDM3A4QSAOT3FWFXA.png?auth=799d9a349a7cb06b7d77e123dd307e119e01dcfdcf2542c540edc7cdfa3832ef&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
@@ -262,10 +331,6 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/V56XV6WZHJCWVGKC2VVIQU5IGI.jpg?auth=cc1fe4f78a2026e734299b4d11770c058c3b280ba6cfc90f40078737de365668&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card eco nophoto" data-cat="eco" href="https://www.infobae.com/america/agencias/2026/12/29/wall-street-cierra-en-rojo-tras-bajar-las-tecnologicas-y-subir-el-rendimiento-de-los-bonos/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Wall Street cierra en rojo por la caída de las tecnológicas y la suba del rendimiento de los bonos</h3><p>El S&amp;P 500 cedió 0,34% y el Nasdaq 0,62% en una rueda marcada por las tensiones globales.</p></div>
-  <div class="src">Infobae (agencias)</div>
-</a>
 <a class="card eco" data-cat="eco" href="https://www.infobae.com/economia/2026/12/29/las-acciones-argentinas-repuntan-a-pesar-de-la-tendencia-negativa-de-wall-street/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Economía</span><h3>Las acciones argentinas repuntan pese al mal clima en Wall Street</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/3DCZGIYQKNCLTPSV3UXLFI2XA4.JPG?auth=49cfe16fb2f36f35206771ac72764c67f28b8abf38dd51a8c1b0d34bc293b0a3&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
@@ -275,6 +340,11 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="head"><span class="cat">Economía</span><h3>El riesgo país sube por tercer día y vuelve a superar los 800 puntos</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/5WCC6J3G4ZDCROB7OLU7BH4RNA.JPG?auth=4f0bcd459efded6fd4d937da577a645f058e3e8ccaf4d944e6ab85dfbaf434a0&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
+</a>
+<a class="card eco" data-cat="eco" href="https://bloomberglinea.com/mercados/wall-street-tras-el-ataque-a-cuba-como-reacciono-el-sp-500-ante-nueve-conflictos-militares" target="_blank" rel="noopener">
+  <div class="head"><span class="cat">Economía</span><h3>Wall Street tras el ataque a Cuba: cómo reaccionó el S&P 500 en nueve conflictos militares anteriores</h3></div>
+  <div class="img"><img src="https://www.bloomberglinea.com/resizer/v2/NG5HGK4RRVAYDFUE2RP6TRFSUM.jpg?auth=0417b95da2832f98981edfe8abc0b1779c2193dd7640dc4dbfcb8eed933533fe&amp;width=1200&amp;height=630&amp;quality=80&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+  <div class="src">Bloomberg Línea</div>
 </a>
 <a class="card dep" data-cat="dep" href="https://www.infobae.com/mexico/deportes/2026/12/29/fulham-vs-arsenal-cuando-y-donde-ver-en-mexico-el-encuentro-de-la-premier-league/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Deportes</span><h3>Fulham vs Arsenal: el líder de la Premier League juega hoy en Craven Cottage</h3></div>
@@ -301,50 +371,6 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
   <div class="img"><img src="https://www.infobae.com/resizer/v2/W2YDIBXNLJDHLFJRNQCYEW7U5M.png?auth=a8a0264b06f3560e22f06fd569ab6f1ea061ee6a0d5425e5db7fda87d6c4fe41&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
   <div class="src">Infobae</div>
 </a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/29/prorrogaron-nuevamente-la-intervencion-del-enacom/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>El Gobierno prorrogó por un año más la intervención del ENACOM</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/CFUCDB2ZBVDFFM2AODEXCN7PXQ.png?auth=b8469e2137673e012a0293039e7345c82249a7eede34d4cc423b0378ac9899c1&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/29/continuidad-vs-pasado-la-consigna-que-imagina-el-gobierno-y-el-calendario-para-activar-la-campana/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>«Continuidad vs. pasado»: la consigna que imagina el Gobierno para la campaña</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/555LXTM24BH4VMK5WGDMONF6L4.JPG?auth=432d49664a695f1230017674e4ca176eb5ca09a3c275e555e797f02a37329eed&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card pol" data-cat="pol" href="https://www.infobae.com/politica/2026/12/29/el-oficialismo-refuerza-su-discurso-frente-al-impacto-del-ataque-a-cuba-y-hasta-suma-un-visible-trazo-de-campana/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Política</span><h3>El oficialismo refuerza su discurso por Cuba y suma un trazo de campaña</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/KVMQRJPWRBFSLAZX4LFQCSDVRA.JPG?auth=0e6ccd763c3cb87f0dd4bda2feb416bcfb2f12c5be8ad7fa4f2a5e182cae95d3&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card tec nophoto" data-cat="tec" href="https://www.infobae.com/america/agencias/2026/12/29/google-revela-que-sufrio-un-ciberataque-en-navidad/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>Google reveló que sufrió un ciberataque durante la Navidad</h3><p>La compañía reconoció el incidente de seguridad en plena semana de fiestas.</p></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card tec" data-cat="tec" href="https://www.infobae.com/estados-unidos/2026/12/29/cinco-lideres-tecnologicos-testificaran-ante-el-congreso-de-eeuu-sobre-la-seguridad-de-la-inteligencia-artificial/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>Cinco líderes tecnológicos testificarán ante el Congreso de EE.UU. sobre la seguridad de la IA</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/AJED3QPKZVFZ5K4VJJXJ7536P4.png?auth=c87e70ca5e03d2c3977cdd38359ef08fe400f4c92499fb4e9dd7ba372ef1e4b0&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card tec" data-cat="tec" href="https://www.infobae.com/tecno/2026/12/29/alerta-en-android-un-malware-roba-contrasenas-y-puede-activar-la-camara-y-el-microfono/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Tecnología</span><h3>Alerta en Android: un malware roba contraseñas y puede activar cámara y micrófono</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/53OB5MVHMJE3TJPTZUPFSHH634.png?auth=581c2ec9141e080ee8c8c11dffbaec54bb83c3599d6338ec981c1b7bbf3cff88&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://bloomberglinea.com/mercados/wall-street-tras-el-ataque-a-cuba-como-reacciono-el-sp-500-ante-nueve-conflictos-militares" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Wall Street tras el ataque a Cuba: cómo reaccionó el S&P 500 en nueve conflictos militares anteriores</h3></div>
-  <div class="img"><img src="https://www.bloomberglinea.com/resizer/v2/NG5HGK4RRVAYDFUE2RP6TRFSUM.jpg?auth=0417b95da2832f98981edfe8abc0b1779c2193dd7640dc4dbfcb8eed933533fe&amp;width=1200&amp;height=630&amp;quality=80&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Bloomberg Línea</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://www.bloomberglinea.com/mercados/el-oro-rebota-por-encima-de-us3600-mientras-el-dolar-retrocede-tras-los-ataques-de-eeuu-a-cuba/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>El oro rebota por encima de los US$3.600 mientras el dólar retrocede</h3></div>
-  <div class="img"><img src="https://www.bloomberglinea.com/resizer/v2/J3K2N3T5AVHT5ITM7C7RG5JARI.jpg?auth=1aa4a39d9516c824dcb8c331950992a5701402c4b0f3003d91e20e60cbb297d2&amp;width=1200&amp;height=630&amp;quality=80&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Bloomberg Línea</div>
-</a>
-<a class="card eco" data-cat="eco" href="https://www.ambito.com/finanzas/wall-street-anticipa-una-baja-las-tensiones-cuba-las-dudas-la-ia-y-presion-los-bonos-n6360495" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Economía</span><h3>Wall Street anticipa una baja por Cuba, las dudas sobre la IA y la presión de los bonos </h3></div>
-  <div class="img"><img src="https://media.ambito.com/p/0201e11838f07d1765d0ef393e541ef5/adjuntos/239/imagenes/042/221/0042221207/mercado-eeuu-wall-street.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Ámbito</div>
-</a>
 <a class="card dep" data-cat="dep" href="https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Deportes</span><h3>River abre otra etapa de venta de entradas para el amistoso con el Inter Miami de Messi</h3></div>
   <div class="img"><img src="https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
@@ -358,30 +384,6 @@ footer{font-size:11px;border-top:1px solid var(--line);padding-top:16px}
 <a class="card dep nophoto" data-cat="dep" href="https://www.infobae.com/espana/agencias/2026/12/29/los-nuggets-rescinden-el-contrato-de-demar-derozan-tras-26-partidos/" target="_blank" rel="noopener">
   <div class="head"><span class="cat">Deportes</span><h3>Los Nuggets rescinden el contrato de DeMar DeRozan tras 26 partidos</h3><p>Giro inesperado en la NBA: Denver prescinde del escolta a mitad de temporada.</p></div>
   <div class="src">Infobae (agencias)</div>
-</a>
-<a class="card far" data-cat="far" href="https://www.lanacion.com.ar/espectaculos/personajes/el-romantico-mensaje-de-abel-pintos-a-mora-calabrese-te-amo-con-locura-nid29122026/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Farándula</span><h3>El romántico mensaje de Abel Pintos para Mora Calabrese</h3></div>
-  <div class="img"><img src="https://www.lanacion.com.ar/resizer/v2/abel-pintos-dedico-romanticas-palabras-a-mora-O4AKDO47DRBLPH5ZHVQ7J4SGG4.png?auth=fc0915d42b516f5074e9d62031e3d6021bd4b1455d4713ae1767c72fe7a3d47d&amp;width=1200&amp;height=800&amp;quality=70&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">La Nación</div>
-</a>
-<a class="card far" data-cat="far" href="https://www.lanacion.com.ar/espectaculos/television/rating-cuanto-midio-la-ultima-gala-de-eliminacion-del-ano-de-masterchef-celebrity-nid29122026/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Farándula</span><h3>Cuánto midió la última gala de eliminación del año de MasterChef Celebrity</h3></div>
-  <div class="img"><img src="https://www.lanacion.com.ar/resizer/v2/gala-de-eliminacion-de-masterchef-AVA6TKPTEBB6FPG4UNQH3TLSR4.jpeg?auth=bd40e7b582cbe41b57d0f4d65659a680bb1d811f19fddfe67ee6b67eb64acc7f&amp;width=1200&amp;height=800&amp;quality=70&amp;smart=true" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">La Nación</div>
-</a>
-<a class="card dep nophoto" data-cat="dep" href="https://www.infobae.com/espana/agencias/2026/12/29/34-120-los-celtics-no-dejan-de-pisar-el-acelerador/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>Los Celtics no levantan el pie del acelerador en la NBA</h3><p>Crónica de otro triunfo contundente de Boston en la liga estadounidense.</p></div>
-  <div class="src">Infobae (agencias)</div>
-</a>
-<a class="card dep" data-cat="dep" href="https://www.infobae.com/deportes/2026/12/29/tiene-87-anos-fue-numero-1-del-mundo-y-sigue-ganando-torneos-sin-el-tenis-no-puedo-vivir/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>A los 87 años, fue número 1 del mundo y sigue ganando torneos: «Sin el tenis no puedo vivir»</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/ZWAOLWZJHFGRXNDJ5CARNF6UEY.jpeg?auth=469451ea8edcd6c8b3dc753d9a2c1a68b1766bc50203d7b4dd97876cb87dfa38&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
-</a>
-<a class="card dep" data-cat="dep" href="https://www.infobae.com/deportes/2026/12/28/mate-reposera-y-sol-la-foto-que-compartio-messi-de-sus-vacaciones-en-funes-a-horas-de-convertirse-en-propietario-de-un-nuevo-club/" target="_blank" rel="noopener">
-  <div class="head"><span class="cat">Deportes</span><h3>Mate, reposera y sol: la foto de Messi en Funes, a horas de ser dueño de un nuevo club</h3></div>
-  <div class="img"><img src="https://www.infobae.com/resizer/v2/ZDT4UPMBTJFWDGC72DRL33EADU.jpg?auth=1aa4a39d9516c824dcb8c331950992a5701402c4b0f3003d91e20e60cbb297d2&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-  <div class="src">Infobae</div>
 </a>
 </div>
 </main>
